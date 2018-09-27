@@ -1,3 +1,5 @@
+As we can do more things with the donations we may receive, list here the list of actions we can do with the paid part timers or full timers.
+
 * Proof Reading wikisource
 * Translate names for openstreetmap.org in tamil
 * Release Ebooks in FreeTamilEbooks.com
