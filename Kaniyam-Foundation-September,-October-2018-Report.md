@@ -1,3 +1,5 @@
+![logo](https://user-images.githubusercontent.com/15311390/46800911-bae1df00-cd76-11e8-8850-81b05a836314.png)
+
 # கணியம் அறக்கட்டளை செப்டம்பர், அக்டோபர் 2018 மாத அறிக்கை
 
 ## தொலை நோக்கு - Vision
