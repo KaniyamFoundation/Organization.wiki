@@ -22,44 +22,39 @@ To ensure that use of Tamil language is advanced, parallel to social economic an
 
 
 ## FreeTamikEbooks.com 
-This month released - 11
-
-Total - 472
+* This month released - 11
+* Total - 472
 
 **Contributors**
 
-S. Rajeswari
-
-Lenin Gurusamy
+* S. Rajeswari
+* Lenin Gurusamy
 
 
 ## Kaniyam.com Articles
-This month - 18
-
-Total - 671
+* This month - 18
+* Total - 671
 
 **Contributors** 
 
-Nithya
-
-Kalarani
-
-s. Kuppan
+* Nithya
+* Kalarani
+* s. Kuppan
 
 
 ## Kaniyam.com Videos
-This month - 5
+This month - 11
 
 **Contributors** 
 
-Nithya
+* Nithya
+* Balaji
 
 
 ## Podcast
 
-This month - 1
-
-Total - 2
+* This month - 1
+* Total - 2
 
 ## Tamil WikiSource
 Last month, we trained 7 tamil students for proofreading books on Tamil Wikisource. Divya completed [one book](https://ta.wikisource.org/s/8xvf) Thanks Balaji for training them.
