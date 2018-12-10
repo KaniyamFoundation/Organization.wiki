@@ -70,37 +70,37 @@ Balaji is creating small video tutorials on proof reading at Tamil Wikisource. T
 
 
 
-## மென்பொருட்கள்
-1. FreeTamilEbooks.com ல் இருந்து நேரடியாக கிண்டிலுக்கு மின்னூல்களை அனுப்ப உதவும் Send2Kindle மென்பொருளில் இருந்த ஒரு பாதுகாப்புப் பிழை சரிசெய்யப்பட்டது. எவரும் XSS எனும் முறை வழியே சர்வரின் பயனர் அணுக்கம் பெறும் வாய்ப்பு இருந்தது. அதற்கான தீர்வுகள் காணப்பட்டு, அவை [நிறுவப்பட்டன.](https://github.com/tshrinivasan/Send2Kindle/commit/8d99b4d9baaa3617e1cc76b86788f3bd2167d2c2). இச்சிக்கலை கண்டறிந்த அபுதாகிர் அவர்களுக்கு நன்றி. 
+## Software
+1. There was a XSS security issue with the Send2Kindle software, where we can send the mobi books to our kindle directly. Abu found this issue and provided solution. [Fix](https://github.com/tshrinivasan/Send2Kindle/commit/8d99b4d9baaa3617e1cc76b86788f3bd2167d2c2) is applied.
 
-2. DNS சர்வரின் ஒரு சிக்கல் காரணமாக, FreeTamilEbooks.com சிலருக்கு கிடைக்காமல், வேறு தளங்களுக்கு மாற்றப்பட்டு வந்தது. இரவி சர்வர் குழுவிடன் செயல்பட்டு சரி செய்தார். லோகேஷ், விக்னேஷ், தனசேகர் ஆகியோருக்கு நன்றி.
+2. There was some issues with DNS server. This caused redirections for many on FreeTamilEbooks.com Thanks to Ravi, Lokesh, Dhanasekar and Vignesh for reporting and fixing.
 
-3. [இணைய வழி உரை ஒலி மாற்றி](https://github.com/fossbalaji/tamil-tts-web/) ( TTS on Web ) மென்பொருள் தயாராகி வருகிறது. தற்போது, சோதனைப் பதிப்பு நிலையில் உள்ளது. ஓரிரு வாரங்களில் வெளியிடுவோம்.
+3. [Web application for TTS](https://github.com/fossbalaji/tamil-tts-web/) is under development. Will release a beta version in 2 or 3 weeks.
 
-4. [எழுத்துணரியின்](http://github.com/KaniyamFoundation/Pdf2Text) விண்டோசு வடிவம் உருவாகி வருகிறது. அவ்வப்போது கிடைக்கும் விண்டோசு கணினிகளில் சோதித்து வருகிறோம்.  ஓரிரு வாரங்களில் வெளியிடுவோம்.
+4. [Windows version for Pdf2Text OCR](http://github.com/KaniyamFoundation/Pdf2Text) is being developed. Will release in 2 or 3 weeks.
 
-5. பஞ்சாபி விக்கியினர் OCR பணிகளுக்காக ஒரு சர்வர் தரக் கேட்டனர். நூலகம் அறக்கட்டளை சார்பில் ஒரு சர்வர் வழங்கப்பட்டது.
-
-
-## இம்மாத நன்கொடையாளர்கள்
-* பெயரிலி - 1000
-* மகாதேவன் - 5500
-* விஜயகுமார் - 5500
-* த. சீனிவாசன் - 2500 ( open-tamil பயிற்சியில் பெற்ற நன்கொடை)
-* த.சீனிவாசன் -   15,000
-* நூலகம் அறக்கட்டளை - சர்வர் (ரூ 350/மாதம்)
-
-சென்ற மாத இருப்பு - 10,000
-
-மொத்தம் கையிருப்பு - 39,500
+5. Panjabi wikisource team asked for a server to run OC scripts. Noolaham Foundation donated a server for them.
 
 
-## செலவுகள்
+## This month Donors
+* Unknown - 1000 INR
+* Mahadevan - 5500 INR
+* Vijaya Kumar- 5500 INR
+* T. Shrinivasan - 2500 INR ( received at open-tamil workshop)
+* T. Shrinivasan -   15,000 INR
+* Noolaham Foundation - server worth of Rs 350/month
 
-இன்னும் விக்கிமூலம் பங்களிப்பாளருக்கான ஊக்கத்தொகை வழங்கப்படவில்லை. டிசம்பர் மாதம் முதல் தொடங்குவோம்.
+Last month balance - 10,000 INR
+
+Total Balance - 39,500 INR
 
 
-## வங்கிக் கணக்கு விவரங்கள்
+## Expenses
+
+We are still not started paying stipend for proof reading works. Will start from December.
+
+
+## Bank account details
 ```
 Kaniyam Foundation
 Account Number : 606 1010 100 502 79
@@ -109,7 +109,7 @@ West Tambaram, Chennai
 IFSC - UBIN0560618
 ```
 
-* உங்கள் நன்கொடைகளை இந்தக் கணக்குக்கு அனுப்பி, கணியம் அறக்கட்டளை செயல்களை ஆதரிக்க வேண்டுகிறோம். 
-* நன்கொடைகளை அனுப்பியபின், உங்கள் பெயர்,நன்கொடை விவரங்களை kaniyamfoundation@gmail.com க்கு அனுப்ப வேண்டுகிறோம்.
+* Please send your donations to this account to support activities of Kaniyam Foundation
+* Send your name, donation details to kaniyamfoundation@gmail.com 
 
-மேலும் விவரங்களுக்கு எழுதுக -  kaniyamfoundation@gmail.com
+For more information or queries, write to -  kaniyamfoundation@gmail.com
