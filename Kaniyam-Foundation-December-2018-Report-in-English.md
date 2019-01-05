@@ -40,14 +40,14 @@ see
 https://ta.wikisource.org/wiki/விக்கிமூலம்:கணியம்_திட்டம்
 
 **Contributors** 
-* Balaji
+
 * Divya
 * Roopa
 * Pavithra
 * Shobiya
 * Arun
 
-
+Thanks to Wikisource Volunteer [Balaji](https://ta.wikisource.org/wiki/%E0%AE%AA%E0%AE%AF%E0%AE%A9%E0%AE%B0%E0%AF%8D:Balajijagadesh) for guiding the project.
 
 ## Software
 1. An Android app is being developed to record audio for wiktionary words. [Source](https://github.com/manimaran96/Wiktionary-Audio).
