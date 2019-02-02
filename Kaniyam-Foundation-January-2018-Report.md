@@ -42,6 +42,8 @@ https://ta.wikisource.org/wiki/விக்கிமூலம்:கணியம
 * Arun
 * Info Farmar
 
+Thanks to Wikisource Volunteer [Balaji](https://ta.wikisource.org/wiki/%E0%AE%AA%E0%AE%AF%E0%AE%A9%E0%AE%B0%E0%AF%8D:Balajijagadesh) for guiding the project.
+
 ## Podcast
 After Aazhi Senthilnathan, announced his public talks in CC-BY-SA license, we are approaching many YouTube Channels and Public Speakers to releasing their talks in Creative Commons license to release them as Podcasts. Thanks to Khaleel Jageer for the followups. 
 
@@ -56,59 +58,63 @@ We are working on releasing them as separate Podcast.
 
 1. [Online Tamil Text to Speech Convertor](http://tts.kaniyam.com/) ( TTS on Web ) is released. source code is here (https://github.com/KaniyamFoundation/tts-web)
 
-2. Youtube அல்லது நம்மிடம் உள்ள ஒலிக்கோப்பை ஒலியோடையாக எளிதில் வெளியிடும் மென்பொருள் உருவாக்கப்பட்டது. மூலநிரல் - https://github.com/KaniyamFoundation/YouTube2Podcast இதன் மூலம் விரைந்து பல ஒலியோடைகளை வெளியிடலாம். உருவாக்கிய கலீல் ஜாகீருக்கு நன்றி. CommandLine ல் இயங்கும் இதை இணைய வழி மென்பொருளாக, அனிதா மாற்றி வருகிறார். மூலநிரல் - https://github.com/anithagk12/metadata
+2. A new software is created to publish Podcasts from a local mp3 file or a youtube URL. SourceCode- https://github.com/KaniyamFoundation/YouTube2Podcast with this we can publish podcasts easily. Thanks to Khaleel for making this. While this is a command line application, Anitha from Trichy is creating this as a Web Application. Source code - https://github.com/anithagk12/metadata
 
-3. விக்கிசனரியில் உள்ள வார்த்தைகளை ஒலியாகப் பதிவு செய்ய [ஆன்டிராய்டு செயலி](https://github.com/manimaran96/Wiktionary-Audio) உருவாக்கப்பட்டு வருகிறது. இதன் சில பிழைகள் களையப்பட்டன. தொடர்ந்து மேம்படுத்தப் பட்டு வருகிறது. 
+3. An Android app is being developed to record audio for wiktionary words. [Source](https://github.com/manimaran96/Wiktionary-Audio). Few bugs are fixed. This is still under development.
 
-4. தமிழ் எழுத்துப்பிழைத்திருத்தி உருவாக்குவதற்கான ஆய்வுகள் தொடங்கப்பட்டுள்ளன. மொழியியல் அறிஞர் திரு. பழனி அவர்கள் பெயர்ச்சொற்களுக்கான விதிகளை அனுப்பியுள்ளார். அவற்றை நிரலாக்கம் செய்ய திட்டமிடுகிறோம்.
+4.  Initial plans for making Tamil spellchecker are started. Linguistic professor Mr. Palani has sent the rules for Nouns. Planning for writing code for this.
 
 
-## புதிய திட்டங்கள்
-பல்வேறு புதிய திட்டங்களுக்கான உரையாடல்களை இங்கே பதிந்து வருகிறோம். 
-* [ஈழம் தமிழப்பனாரின் மின்னூல்களை வெளியிடுதல்](https://github.com/KaniyamFoundation/Ebooks/issues/177)
-* [தமிழ் மண் பதிப்பக நூல்களை வாங்குதல்](https://github.com/KaniyamFoundation/ProjectIdeas/issues/5)
-* [மிர், ராதுகா, முன்னேற்றப் பதிப்பக நூல்களை மின்னூலாக்கம் செய்தல்](https://github.com/KaniyamFoundation/ProjectIdeas/issues/13)
+## New Projects
+
+Writing the discussions about new projects.
+
+* [Getting Scanned ebooks from Tamilappanar](https://github.com/KaniyamFoundation/Ebooks/issues/177)
+* [Buying 600 ebooks as word doc in unicode](https://github.com/KaniyamFoundation/ProjectIdeas/issues/5)
+* [Scanning Mir, Raduga, Progressive Publishers](https://github.com/KaniyamFoundation/ProjectIdeas/issues/13)
 * [DIY Scaner](https://github.com/KaniyamFoundation/ProjectIdeas/issues/9)
-* [PDF கோப்புகளுக்கென ஒரு ஆவணகம்](https://github.com/KaniyamFoundation/ProjectIdeas/issues/6)
-* [ஆளுமைகளின் உரைகளை ஆவணப்படுத்துதல்](https://github.com/KaniyamFoundation/ProjectIdeas/issues/14)
-* [புதுக்கோட்டை ஞானாலயா நூல்களை scan செய்தல்](https://github.com/KaniyamFoundation/ProjectIdeas/issues/3)
-* [தமிழ் நிரலாக்கத்துக்கான முழு நேரப் பணியாளர்](https://github.com/KaniyamFoundation/ProjectIdeas/issues/4)
-* [புத்தகங்கள் அனுமதி பெற பயணம்](https://github.com/KaniyamFoundation/ProjectIdeas/issues/16)
+* [New site for PDF only ebooks](https://github.com/KaniyamFoundation/ProjectIdeas/issues/6)
+* [Archiving the talks of celebrities](https://github.com/KaniyamFoundation/ProjectIdeas/issues/14)
+* [Scanning books of Pudukottai Gnanalaya Library](https://github.com/KaniyamFoundation/ProjectIdeas/issues/3)
+* [Hiring full time developer for Tamil software development](https://github.com/KaniyamFoundation/ProjectIdeas/issues/4)
+* [Travel to meet authors to get their works in CC License](https://github.com/KaniyamFoundation/ProjectIdeas/issues/16)
 
-போதுமான நன்கொடைகள், சரியான திட்டமிடல்கள், தகுந்த பங்களிப்பாளர்களைப் பெற்ற பின் இத்திட்டங்கள் செயல் வடிவம் பெறும்.
+Once all the plans, contributors and enough funds are raised, these plans will get into actions.
 
-## இம்மாத நன்கொடையாளர்கள்
-* அம்பேத்கர், குப்பம், ஆந்திரம் - ரூ 13,000
-* த.சீனிவாசன், சென்னை - ரூ 10,000
-* ரேவதி குப்புசாமி - ரூ 500
-மொத்தம் - ரூ 23,500
+## This month Donors
+* Ambedkar, Kuppam, Andra - Rs 13,000
+* T Shrinivasan - Rs 10,000
+* Revathi Kuppusamy - Rs 500
+Total - Rs 23,500
 
-இணைய வளங்கள் நன்கொடைகள்
-* நூலகம் அறக்கட்டளை - சர்வர் (ரூ 350/மாதம்)
-* E2E Networks - சர்வர் ( ரூ 730/மாதம்)
+Dontations - Internet Resources
+* Noolaham Foundation - server worth of Rs 350/month
+* E2E Networks  - server worth of Rs 730/month
 
-சென்ற மாத இருப்பு - ரூ 96,000
-
-
+Last month balance  - ரூ 96,000
 
 
-## செலவுகள்
-
-1. லெனின் குருசாமி - 1335 - கணியம் அறக்கட்டளை 2019 நாட்காட்டி (சோதனை முயற்சி)
-2. திவ்யா - 965 - விக்கி மூலம்
-3. பவித்ரா - 552 - விக்கி மூலம்
-4. அன்வர் - 3000 - கோவை பயணம் - சில நூலாசிரியர்களை நேரில் கண்டு, அவர்கள் படைப்புகளை கி.கா உரிமையில் பெறுதல்
-5. த. சீனிவாசன் - 800 - முன்னேற்றப் பதிப்ப நூல்கள் வாங்கியதற்காக
-
-மொத்த செலவுகள் - ரூ 6652
 
 
-மொத்தம் கையிருப்பு - ரூ 96,000 + ரூ 23500 - ரூ 6652 = ரூ 1,12,848
+## Expenses
 
-இந்த இணைப்பில் அனைத்து வரவு, செலவு விவரங்கள் பகிரப்படுகின்றன.
-https://docs.google.com/spreadsheets/d/1zBXZzjYP_WKfm4y3EpTYw5yOTOeA-sSp8mcNjjNAUe0/edit?usp=sharing
+1. Lenin Gurusamy - 1335 - Experimented with a New Year calendar for 2019. 
+2. Divya - 965 - WikiSource
+3. Pavithra - 552 - WikiSource
+4. Anwar - 3000 - Travel to meet authors to get their works in CC License
+5. T Shrinivasan - 800 - Bought 30 Russian Tamil Books for Scanning
 
-## வங்கிக் கணக்கு விவரங்கள்
+Total - Rs 6652
+
+
+Total Balance - Rs 96,000 + Rs 23,500 - Rs 6652 = Rs 1,12,848
+
+
+Donations and expense details are documented [in this sheet](https://docs.google.com/spreadsheets/d/1zBXZzjYP_WKfm4y3EpTYw5yOTOeA-sSp8mcNjjNAUe0/edit#gid=0) .
+
+
+
+## Bank account details
 ```
 Kaniyam Foundation
 Account Number : 606 1010 100 502 79
@@ -117,7 +123,7 @@ West Tambaram, Chennai
 IFSC - UBIN0560618
 ```
 
-* உங்கள் நன்கொடைகளை இந்தக் கணக்குக்கு அனுப்பி, கணியம் அறக்கட்டளை செயல்களை ஆதரிக்க வேண்டுகிறோம். 
-* நன்கொடைகளை அனுப்பியபின், உங்கள் பெயர்,நன்கொடை விவரங்களை kaniyamfoundation@gmail.com க்கு அனுப்ப வேண்டுகிறோம்.
+* Please send your donations to this account to support activities of Kaniyam Foundation
+* Send your name, donation details to kaniyamfoundation@gmail.com 
 
-மேலும் விவரங்களுக்கு எழுதுக -  kaniyamfoundation@gmail.com
+For more information or queries, write to -  kaniyamfoundation@gmail.com
