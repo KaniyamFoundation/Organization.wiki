@@ -50,7 +50,7 @@ After Aazhi Senthilnathan, announced his public talks in CC-BY-SA license, we ar
 * Vaasagasalai is a literature group, which conducts meetups every weekend, around TamilNadu. Their YouTube channel videos are released in Creative Commons License. https://www.youtube.com/channel/UCh3dIFfxy5cp1DBAlthHctA/videos 
 We are working on releasing them as separate Podcast.
 
-*[TNCPIM Videos](https://www.youtube.com/user/tncpim/videos) are already being released in CC license. We release them as podcasts on Tamil Politics Talk Podcast (அரசியல் உரைகள் ஒலியோடை)
+* [TNCPIM Videos](https://www.youtube.com/user/tncpim/videos) are already being released in CC license. We release them as podcasts on Tamil Politics Talk Podcast (அரசியல் உரைகள் ஒலியோடை)
 
 
 
