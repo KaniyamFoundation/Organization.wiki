@@ -126,6 +126,7 @@ IFSC - UBIN0560618
 ## QR Code for UPI apps
 Note: Sometimes UPI does not work properly, in that case kindly use Account number and IFSC code for internet banking.
 
+![upi-kaniyam-foundation-qr-code](https://user-images.githubusercontent.com/1268536/53980030-4ba9c480-4135-11e9-8e17-7cc7635ca7fb.jpg)
 
 ## Contact Details
 
