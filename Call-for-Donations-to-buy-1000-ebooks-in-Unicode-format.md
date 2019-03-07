@@ -1,5 +1,7 @@
 ## Kaniyam Foundation
 
+![](https://user-images.githubusercontent.com/15311390/46800911-bae1df00-cd76-11e8-8850-81b05a836314.png)
+
 We are working on to create an environment where all virtual resource, tools and knowledge related to Tamil Language and ethnic groups, are accessible free and open to all. Our works so far.
 
 [Kaniyam.com](http://Kaniyam.com) - Publishing articles and ebooks on Free/Open Source software in Tamil, for 7 years
@@ -98,26 +100,27 @@ Getting donation of 5 Lakh Rupees in two months is a huge goal. still, we are be
 We request you to donate on or before March 2019.
 
 
-Transparency Policy
+## Transparency Policy
 
 
 All the works of kaniyam Foundation, Donations, Expenses are published as monthly reports at Kaniyam.com 
+
 New project ideas are discussed here [github.com/KaniyamFoundation/ProjectIdeas/issues](http://github.com/KaniyamFoundation/ProjectIdeas/issues) 
+
 In this spreadsheet, all the donations/expenses are shared [https://docs.google.com/spreadsheets/d/1zBXZzjYP_WKfm4y3EpTYw5yOTOeA-sSp8mcNjjNAUe0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1zBXZzjYP_WKfm4y3EpTYw5yOTOeA-sSp8mcNjjNAUe0/edit?usp=sharing)
 
 ## Bank Details
  
-
+```
 Kaniyam Foundation
 Account Number : 606 1010 100 502 79
 Union Bank Of India
 West Tambaram, Chennai
-IFSC – UBIN0560618
-Account Type : Current Account
+IFSC - UBIN0560618
+```
 
- 
-
-Send a mail to kaniyamfoundation@gmail.com after a donation to confirm.
+* Please send your donations to this account to support activities of Kaniyam Foundation
+* Send your name, donation details to kaniyamfoundation@gmail.com 
 
 
 ## QR Code for UPI apps
