@@ -6,7 +6,7 @@ We are working on to create an environment where all virtual resource, tools and
 
 [FreeTamilEbooks.com](http://FreeTamilEbooks.com) - Released 500 free ebooks in Creative Commons license, in 5.5 years.
 
-[ta.wikisource.org](http:// ta.wikisource.org) - Along with wikipedia contributors, more than 2000 PDF books are OCRed and being proofread.
+[ta.wikisource.org](http://ta.wikisource.org) - Along with wikipedia contributors, more than 2000 PDF books are OCRed and being proofread.
 
 Various software for these works are being created and released as Free/Open Source Software at [https://github.com/KaniyamFoundation](https://github.com/KaniyamFoundation)
 
