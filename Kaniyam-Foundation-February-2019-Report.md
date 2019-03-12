@@ -15,8 +15,7 @@ To ensure that use of Tamil language is advanced, parallel to social economic an
 
 ## Events
 * [NLP Workshop - SRM Valliammai Engineering College, Chennai](http://www.kaniyam.com/nlp-workshop-at-srm-valliammai-engg-collge-chennai/)
-
-*[Workshop on Cover Images creation for Sangam Literature Ebooks](http://www.kaniyam.com/event-nots-cover-images-creation-for-ebooks/)
+* [Workshop on Cover Images creation for Sangam Literature Ebooks](http://www.kaniyam.com/event-nots-cover-images-creation-for-ebooks/)
 
 ## 1000 Ebooks
 Published a call for donation to buy 1000 ebooks in unicode format here - http://www.kaniyam.com/call-for-donation-to-buy-1000-books-in-unicode-format/
