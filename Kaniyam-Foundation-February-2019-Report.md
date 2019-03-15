@@ -28,7 +28,7 @@ Thanks for all the donors.
 
 ## Activities
 
-| No | Activities                        | This Month | Total | Contributors                                        | 
+| No | Activities                        | This Month | Total | This Month Contributors                                        | 
 |-----|---------------------------------|------------|---------|------------------------------------------------------| 
 | 1   | FreeTamikEbooks.com Ebooks | 0        | 506     |  | 
 | 2   |  Kaniyam.com articles               | 14        | 709    | R.Asokan - Kalarani - S.Kuppan - Nithya                        | 
