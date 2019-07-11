@@ -56,44 +56,40 @@ https://ta.wikisource.org/wiki/விக்கிமூலம்:கணியம
 
 ## Releasing Digital Works on Creative Commons License
 
-* Dr. Phili Iruthayanath books are going to be released in CC license. See the efforts here 
-https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/16
+* Dr. Phili Iruthayanath books are going to be released in CC license. [See the efforts here](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/16)
 
-*  Payanam Publisher's books are going to be released in CC license. See the efforts here  https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/15
+*  Payanam Publisher's books are going to be released in CC license. [See the efforts here.](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/15)
 
 
-* Gnanasambandam, Writer, Pondicherry -  books are going to be released in CC license. See the efforts here 
-https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/10 மற்றும் 
- https://connect.fshm.in/notice/9j1b50tbPK5K14a9ce
+* Gnanasambandam, Writer, Pondicherry -  books are going to be released in CC license. [See the efforts here]( 
+https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/10) and [notes here](https://connect.fshm.in/notice/9j1b50tbPK5K14a9ce)
 
-* Singer Roja Adithya released her youtube channel in CC license.
-https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/9
+* Singer Roja Adithya released her youtube channel in [CC license.](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/9)
 
 Thanks to Khaleel Jageer, Anwar for finding great content team and asking them to release their works in Creative Commons License.
 
 
 ## Software
 
-1. Sanga Elakkiyam - Following the android app for Tamil Sangam Literature, we are working on to release a website for this. Anitha is making the website. Source code is here - https://github.com/anithagk12/Tamilbooks
+1. Sanga Elakkiyam - Following the android app for Tamil Sangam Literature, we are working on to release a website for this. Anitha is making the website. [Source code is here](https://github.com/anithagk12/Tamilbooks)
 
-2. Nithya is working on creating an OCR for Tamil using machine learning. Details here - https://github.com/KaniyamFoundation/ProjectIdeas/issues/37
+2. Nithya is working on creating an OCR for Tamil using machine learning. [Details are here](https://github.com/KaniyamFoundation/ProjectIdeas/issues/37)
 
-3. Sudharsan and Anitha are working on creating cover images for ebooks automatically. Details are here -  https://github.com/KaniyamFoundation/ProjectIdeas/issues/35
+3. Sudharsan and Anitha are working on creating cover images for ebooks automatically. [Details are here](https://github.com/KaniyamFoundation/ProjectIdeas/issues/35)
 
 ## Scanning a very old book
-'Pathartha Guna Sindamani' is an old book, released in 1888. Warrant Bala gave this book for scanning. Kalyan of greendms.in scanned the book. Post processing work is going on. Will release it as PDF soon. Details are here. https://github.com/KaniyamFoundation/ProjectIdeas/issues/38
+'Pathartha Guna Sindamani' is an old book, released in 1888. Warrant Bala gave this book for scanning. Kalyan of greendms.in scanned the book. Post processing work is going on. Will release it as PDF soon. [Details are here.](https://github.com/KaniyamFoundation/ProjectIdeas/issues/38)
 
 ##  Collecting all the nouns in Tamil
 
-We started to collect all the nouns in Tamil.  Details are here - https://github.com/KaniyamFoundation/awesome-tamil-nlp/issues/1
+We started to collect all the nouns in Tamil.  [Details are here](https://github.com/KaniyamFoundation/awesome-tamil-nlp/issues/1)
 
 In this spreadsheet, https://docs.google.com/spreadsheets/d/1FqiFLstsTo6DXsPKPKzp7iPKR49Ml2k81UPR6Nq6inQ/edit?usp=sharing totally 83695 nouns are added.
 
 Thanks to Divya for the great contributions.
 
 ## Translating strings in OpenStreetMap.org to Tamil
-OpenStreetMap.org needs strings to translated in Tamil. Started a project for this. Details are here 
-https://github.com/KaniyamFoundation/osm_tamil_translations/issues
+OpenStreetMap.org needs strings to translated in Tamil. Started a project for this. [Details are here](https://github.com/KaniyamFoundation/osm_tamil_translations/issues)
 
 Anitha is getting the strings from OSM and Arunachalam is translating them.
 
@@ -103,7 +99,7 @@ When writers release their works in CC license, they give as print books or as P
 
 Contributors - Anwar (Gets the books), Lenin Gurusamy (Scan), Anwar (OCR), Thara (Proofread)
 
-So far 1600 pages have been proofread. Project details are here. https://github.com/KaniyamFoundation/Proofread-Works/issues
+So far 1600 pages have been proofread. [Project details are here.](https://github.com/KaniyamFoundation/Proofread-Works/issues)
 
 
 
