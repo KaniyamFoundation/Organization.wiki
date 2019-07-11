@@ -127,49 +127,41 @@ Writing the discussions about new projects here. https://github.com/KaniyamFound
 
 | No | Name                       | Donation | 
 |-----|---------------------------- |-------|
-| 1   | Elantamil | 10000      | 
-| 2   | Mohan           | 3000        | 
-| 3   | Venkat            | 101          | 
-| 4   | Velankanni    | 1250          |
-| 5   | Panagudi Sankar Kumar  | 1000         |
-| 6   | Sakthivel | 100          |
-| 7   | R. Ramasamy   | 2000          |
-| 8   | Unknown   | 2000          |
-| 9   | Unknown   | 250          |
-| 10  | Kalarani Lakshmanan  | 5000          |
-| 11  | Ilavarasan Varadharajan   | 5001          |
-| 12  | Unknown  | 1000          |
-| 13  | Unknown   | 500          |
-| 14  | Revathi Kannan   | 150          |
-| 15  | Dhanasekar | 500          |
-| 16  | Abdul Kadhar   | 1000          |
-| 17  | Dhanasekar   | 200          |
-| 18  | Unknown   | 1000          |
-| 19  | Vasanth | 3000          |
-| 20  | Unknown | 200          |
-| 21  | Unknown | 1500         |
+| 1   | Unknown | 500      | 
+| 2   | Rajeev           | 1,000        | 
+| 3   | K. Sankar            | 10,000          | 
+| 4   | Suba. Rathnagiri    | 1,000          |
+| 5   | Panagudi Sankar Kumar  | 1,000         |
+| 6   | Unknown | 2,000          |
+| 7   | Unknown   | 2,000          |
+| 8   | Free Software Users Group, Villupuram   | 20,000          |
+| 9   | Unknown   | 2,000          |
+| 10  | Unknown  | 1,000          |
+| 11  | Divya   | 1,000          |
 
-Total - Rs 29,752
+Total - Rs 41,500
 
 Dontations - Internet Resources
 * Noolaham Foundation - server worth of Rs 350/month
 * E2E Networks  - server worth of Rs 730/month
 
-Last month balance  - Rs 1,24,698
+Last month balance  - Rs 1,04,050
 
 
 
 
 ## Expenses
 
-1. Maanavar Publishers - Rs 50,000 - Received first 100 ebooks in Unicode format
-2. Divya - Rs 400 - Wikisource Proofreading
+1. FTE app release party, Villupuram - Rs 17,700 
+2. Pavithra - prood reading at Tamil Wikisource - Rs 4,555 
+3. Bought Mir publication books - Rs 800
+4. Scanned an old book - Rs 1,500
+
+Total expenses  - Rs  24,555
 
 
-Total expenses - Rs 50,4000
+Total Balance - Rs 1,04,050 + Rs 41,500 - Rs 24,555 = Rs 1,20,995
 
-
-Total Balance - Rs 1,24,698 + Rs 29,752 - Rs 50,400 = Rs 1,04,050
 
 
 Donations and expense details are documented [in this sheet](https://docs.google.com/spreadsheets/d/1zBXZzjYP_WKfm4y3EpTYw5yOTOeA-sSp8mcNjjNAUe0/edit#gid=0) .
