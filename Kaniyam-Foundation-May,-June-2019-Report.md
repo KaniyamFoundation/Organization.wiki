@@ -1,0 +1,153 @@
+[Report in Tamil](https://github.com/KaniyamFoundation/Organization/wiki/%E0%AE%95%E0%AE%A3%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D-%E0%AE%85%E0%AE%B1%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B3%E0%AF%88-%E0%AE%AE%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AF%81,-%E0%AE%8F%E0%AE%AA%E0%AF%8D%E0%AE%B0%E0%AE%B2%E0%AF%8D--2019-%E0%AE%AE%E0%AE%BE%E0%AE%A4-%E0%AE%85%E0%AE%B1%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%88)
+
+[Report in English](https://github.com/KaniyamFoundation/Organization/wiki/Kaniyam-Foundation-March,-April-2019-Report/)
+
+# Kaniyam Foundation March, April 2019 Report
+
+
+![](https://user-images.githubusercontent.com/15311390/46800911-bae1df00-cd76-11e8-8850-81b05a836314.png)
+
+## Vision
+
+An environment where all virtual resource, tools and knowledge related to Tamil Language and ethnic groups,  are accessible free and open to all.
+
+
+## Mission 
+
+To ensure that the use of Tamil language is advanced, parallel to social economic and scientific development and to provide knowledge and resources free and open to all. 
+
+
+## Events
+* [FreeTamilEbooks Android App release party – 12/05/2019](http://www.kaniyam.com/event-notes-fte-app-release/)
+
+
+## 1000 Ebooks
+Published a call for donation to buy 1000 ebooks in unicode format here - http://www.kaniyam.com/call-for-donation-to-buy-1000-books-in-unicode-format/
+
+
+**Here is the happy news**
+
+**University of Toronto, Canada (UTSC)** , has provided all the amount to purchase these 1000 ebooks. We have to make and release all the ebooks as epub, mobi, PDF, HTML, txt, odt with cover images in short time. The following works are being done. Hiring few full timers for this work, Training materals as text, video for them,  MoU between Kaniyam and UTSC, Announcement document of releaseing all these books in Creative Commons license. Will give public announcements as soon as possible.
+
+As we plan for 3-4 full timers, we need to pay them as monthly salary. We are looking for donations to cover this expense. 
+
+Thanks for all the donors.
+
+
+## Activities
+
+| No | Activities                        | This Month | Total | This Month Contributors                                        | 
+|-----|---------------------------------|------------|---------|------------------------------------------------------| 
+| 1   | FreeTamikEbooks.com Ebooks | 4        | 512     |   Lenin Gurusamy, Anwar, S. Rajeswari |
+| 2   | Kaniyam.com articles              | 56        | 778    | D. Nithya - R.Asokan - Kalarani - S.Kuppan - Kendiran                      | 
+| 3   | Kaniyam.com Videos           | 12       | 32    | D. Nithya | 
+| 4   | Kaniyam.com ebooks              | 1       | 15    | D. Nithya | 
+
+
+## Tamil Wikisource
+
+Created a project page at Tamil wikisource for kaniyam contributions. Wrote about the goals, guidelines for contributors etc. 9 contributors joined so far. One ebook is proofread, validated fully and released. 4 books are proofread and waiting for validation. Here is the  [List of books being worked on](https://ta.wikisource.org/s/8xzy) 
+
+see
+https://ta.wikisource.org/wiki/விக்கிமூலம்:கணியம்_திட்டம்
+
+
+
+
+## Releasing Digital Works on Creative Commons License
+
+* Tamil Heritage Agriculture Promotor Gnana Prakasam released his talk in CC License - https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/6
+
+Thanks to Khaleel Jageer, Anwar for the finding great content team and asking them to release their works in Creative Commons License.
+
+
+## Software
+
+1. [Released an android app - Sanga Elakkiyam](http://www.kaniyam.com/releasing-sangaelakkiyam-android-app-for-tamil-literature/)
+
+2. An Android app is being developed to record audio for wiktionary words. [Source](https://github.com/manimaran96/Wiktionary-Audio). Few bugs are fixed. This is still under development.
+
+
+## New Projects
+
+Writing the discussions about new projects.
+
+* [Buying 1000 ebooks in unicode format](https://github.com/KaniyamFoundation/ProjectIdeas/issues/5)
+* [Scanning an Old Book](https://github.com/KaniyamFoundation/ProjectIdeas/issues/38)
+* [Create new Tamil OCR using Machine Learning](https://github.com/KaniyamFoundation/ProjectIdeas/issues/37)
+* [Create 1000 ebooks cover images automatically](https://github.com/KaniyamFoundation/ProjectIdeas/issues/35)
+* [Website for Sanga elakkiyam ebooks](https://github.com/KaniyamFoundation/ProjectIdeas/issues/34)
+* [Translate wikidate Lexeme interface in Tamil](https://github.com/KaniyamFoundation/ProjectIdeas/issues/29)
+* [Hand written recognision for Tamil](https://github.com/KaniyamFoundation/ProjectIdeas/issues/22)
+* [The History of Everything - App in Tamil](https://github.com/KaniyamFoundation/ProjectIdeas/issues/19)
+* [Collecting all Tamil Nouns](https://github.com/KaniyamFoundation/ProjectIdeas/issues/18)
+
+
+
+## This month Donors
+
+
+| No | Name                       | Donation | 
+|-----|---------------------------- |-------|
+| 1   | Elantamil | 10000      | 
+| 2   | Mohan           | 3000        | 
+| 3   | Venkat            | 101          | 
+| 4   | Velankanni    | 1250          |
+| 5   | Panagudi Sankar Kumar  | 1000         |
+| 6   | Sakthivel | 100          |
+| 7   | R. Ramasamy   | 2000          |
+| 8   | Unknown   | 2000          |
+| 9   | Unknown   | 250          |
+| 10  | Kalarani Lakshmanan  | 5000          |
+| 11  | Ilavarasan Varadharajan   | 5001          |
+| 12  | Unknown  | 1000          |
+| 13  | Unknown   | 500          |
+| 14  | Revathi Kannan   | 150          |
+| 15  | Dhanasekar | 500          |
+| 16  | Abdul Kadhar   | 1000          |
+| 17  | Dhanasekar   | 200          |
+| 18  | Unknown   | 1000          |
+| 19  | Vasanth | 3000          |
+| 20  | Unknown | 200          |
+| 21  | Unknown | 1500         |
+
+Total - Rs 29,752
+
+Dontations - Internet Resources
+* Noolaham Foundation - server worth of Rs 350/month
+* E2E Networks  - server worth of Rs 730/month
+
+Last month balance  - Rs 1,24,698
+
+
+
+
+## Expenses
+
+1. Maanavar Publishers - Rs 50,000 - Received first 100 ebooks in Unicode format
+2. Divya - Rs 400 - Wikisource Proofreading
+
+
+Total expenses - Rs 50,4000
+
+
+Total Balance - Rs 1,24,698 + Rs 29,752 - Rs 50,400 = Rs 1,04,050
+
+
+Donations and expense details are documented [in this sheet](https://docs.google.com/spreadsheets/d/1zBXZzjYP_WKfm4y3EpTYw5yOTOeA-sSp8mcNjjNAUe0/edit#gid=0) .
+
+
+
+## Bank account details
+```
+Kaniyam Foundation
+Account Number : 606 1010 100 502 79
+Union Bank Of India
+West Tambaram, Chennai
+IFSC - UBIN0560618
+```
+
+* Please send your donations to this account to support activities of Kaniyam Foundation
+* Send your name, donation details to kaniyamfoundation@gmail.com 
+
+For more information or queries, write to -  kaniyamfoundation@gmail.com
