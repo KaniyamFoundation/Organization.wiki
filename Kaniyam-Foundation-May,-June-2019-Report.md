@@ -38,15 +38,15 @@ Thanks for all the donors.
 
 | No | Activities                        | This Month | Total | This Month Contributors                                        | 
 |-----|---------------------------------|------------|---------|------------------------------------------------------| 
-| 1   | FreeTamikEbooks.com Ebooks | 4        | 512     |   Lenin Gurusamy, Anwar, S. Rajeswari |
-| 2   | Kaniyam.com articles              | 56        | 778    | D. Nithya - R.Asokan - Kalarani - S.Kuppan - Kendiran                      | 
-| 3   | Kaniyam.com Videos           | 12       | 32    | D. Nithya | 
-| 4   | Kaniyam.com ebooks              | 1       | 15    | D. Nithya | 
+| 1   | FreeTamikEbooks.com Ebooks | 41        | 552     |   Lenin Gurusamy, Anwar, S. Rajeswari, G.Sumathi,Julbihar Ahmed |
+| 2   | Kaniyam.com articles              | 40        | 806    | D. Nithya - R.Asokan - Kalarani - S.Kuppan - P.Mahalakshmi                      | 
+| 3   | Kaniyam.com Videos           | 12       | 44    | D. Nithya, P.Mahalakshmi | 
+
 
 
 ## Tamil Wikisource
 
-Created a project page at Tamil wikisource for kaniyam contributions. Wrote about the goals, guidelines for contributors etc. 9 contributors joined so far. One ebook is proofread, validated fully and released. 4 books are proofread and waiting for validation. Here is the  [List of books being worked on](https://ta.wikisource.org/s/8xzy) 
+Created a project page at Tamil wikisource for kaniyam contributions. Wrote about the goals, guidelines for contributors etc. 9 contributors joined so far. One ebook is proofread, validated fully and released. 30 books are proofread and waiting for validation. Here is the  [List of books being worked on](https://ta.wikisource.org/s/8xzy) 
 
 see
 https://ta.wikisource.org/wiki/விக்கிமூலம்:கணியம்_திட்டம்
@@ -56,9 +56,20 @@ https://ta.wikisource.org/wiki/விக்கிமூலம்:கணியம
 
 ## Releasing Digital Works on Creative Commons License
 
-* Tamil Heritage Agriculture Promotor Gnana Prakasam released his talk in CC License - https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/6
+* Dr. Phili Iruthayanath books are going to be released in CC license. See the efforts here 
+https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/16
 
-Thanks to Khaleel Jageer, Anwar for the finding great content team and asking them to release their works in Creative Commons License.
+*  Payanam Publisher's books are going to be released in CC license. See the efforts here  https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/15
+
+
+* Gnanasambandam, Writer, Pondicherry -  books are going to be released in CC license. See the efforts here 
+https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/10 மற்றும் 
+ https://connect.fshm.in/notice/9j1b50tbPK5K14a9ce
+
+* Singer Roja Adithya released her youtube channel in CC license.
+https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/9
+
+Thanks to Khaleel Jageer, Anwar for finding great content team and asking them to release their works in Creative Commons License.
 
 
 ## Software
