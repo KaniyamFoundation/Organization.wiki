@@ -74,24 +74,51 @@ Thanks to Khaleel Jageer, Anwar for finding great content team and asking them t
 
 ## Software
 
-1. [Released an android app - Sanga Elakkiyam](http://www.kaniyam.com/releasing-sangaelakkiyam-android-app-for-tamil-literature/)
+1. Sanga Elakkiyam - Following the android app for Tamil Sangam Literature, we are working on to release a website for this. Anitha is making the website. Source code is here - https://github.com/anithagk12/Tamilbooks
 
-2. An Android app is being developed to record audio for wiktionary words. [Source](https://github.com/manimaran96/Wiktionary-Audio). Few bugs are fixed. This is still under development.
+2. Nithya is working on creating an OCR for Tamil using machine learning. Details here - https://github.com/KaniyamFoundation/ProjectIdeas/issues/37
+
+3. Sudharsan and Anitha are working on creating cover images for ebooks automatically. Details are here -  https://github.com/KaniyamFoundation/ProjectIdeas/issues/35
+
+## Scanning a very old book
+'Pathartha Guna Sindamani' is an old book, released in 1888. Warrant Bala gave this book for scanning. Kalyan of greendms.in scanned the book. Post processing work is going on. Will release it as PDF soon. Details are here. https://github.com/KaniyamFoundation/ProjectIdeas/issues/38
+
+##  Collecting all the nouns in Tamil
+
+We started to collect all the nouns in Tamil.  Details are here - https://github.com/KaniyamFoundation/awesome-tamil-nlp/issues/1
+
+In this spreadsheet, https://docs.google.com/spreadsheets/d/1FqiFLstsTo6DXsPKPKzp7iPKR49Ml2k81UPR6Nq6inQ/edit?usp=sharing totally 83695 nouns are added.
+
+Thanks to Divya for the great contributions.
+
+## Translating strings in OpenStreetMap.org to Tamil
+OpenStreetMap.org needs strings to translated in Tamil. Started a project for this. Details are here 
+https://github.com/KaniyamFoundation/osm_tamil_translations/issues
+
+Anitha is getting the strings from OSM and Arunachalam is translating them.
+
+## Scan, OCR, Proofread
+
+When writers release their works in CC license, they give as print books or as PDF files. We started to Scan them, do OCR, Proofread and release as ebooks. Thara joined the team as fulltimer for proofreading works.
+
+Contributors - Anwar (Gets the books), Lenin Gurusamy (Scan), Anwar (OCR), Thara (Proofread)
+
+So far 1600 pages have been proofread. Project details are here. https://github.com/KaniyamFoundation/Proofread-Works/issues
+
 
 
 ## New Projects
 
-Writing the discussions about new projects.
+Writing the discussions about new projects here. https://github.com/KaniyamFoundation/ProjectIdeas/issues
 
-* [Buying 1000 ebooks in unicode format](https://github.com/KaniyamFoundation/ProjectIdeas/issues/5)
-* [Scanning an Old Book](https://github.com/KaniyamFoundation/ProjectIdeas/issues/38)
-* [Create new Tamil OCR using Machine Learning](https://github.com/KaniyamFoundation/ProjectIdeas/issues/37)
-* [Create 1000 ebooks cover images automatically](https://github.com/KaniyamFoundation/ProjectIdeas/issues/35)
-* [Website for Sanga elakkiyam ebooks](https://github.com/KaniyamFoundation/ProjectIdeas/issues/34)
-* [Translate wikidate Lexeme interface in Tamil](https://github.com/KaniyamFoundation/ProjectIdeas/issues/29)
-* [Hand written recognision for Tamil](https://github.com/KaniyamFoundation/ProjectIdeas/issues/22)
-* [The History of Everything - App in Tamil](https://github.com/KaniyamFoundation/ProjectIdeas/issues/19)
-* [Collecting all Tamil Nouns](https://github.com/KaniyamFoundation/ProjectIdeas/issues/18)
+
+* [Tamil OCR using Machine Learning](https://github.com/KaniyamFoundation/ProjectIdeas/issues/37)
+* [The History of Everything - app in Tamil](https://github.com/KaniyamFoundation/ProjectIdeas/issues/19)
+* [Digitization project on Jamal Mohemmad College, Trichy](https://github.com/KaniyamFoundation/ProjectIdeas/issues/51)
+* [Create video tutorials for all Free Sotware](https://github.com/KaniyamFoundation/ProjectIdeas/issues/47)
+* [Documenting all old Coins](https://github.com/KaniyamFoundation/ProjectIdeas/issues/30)
+* [Digitization of Mir, Raduka, Progressive Publications](https://github.com/KaniyamFoundation/ProjectIdeas/issues/13)
+
 
 
 
