@@ -21,11 +21,11 @@
 
 
 
-மதுரையில் மின்னூலாக்கப் பயிற்சிப் பட்டறை – டிசம்பர் 01, 2019 http://www.kaniyam.com/workshop-on-ebook-making-at-madurai/
+* [மதுரையில் மின்னூலாக்கப் பயிற்சிப் பட்டறை – டிசம்பர் 01, 2019] (http://www.kaniyam.com/workshop-on-ebook-making-at-madurai/)
 
 
 	
-தமிழ்ப்புலவர் தளத்தின் மூல நிரல் வெளியீட்டு விழா http://www.kaniyam.com/event-notes-on-releasing-source-code-of-tamilpulavar-org/
+* [தமிழ்ப்புலவர் தளத்தின் மூல நிரல் வெளியீட்டு விழா] (http://www.kaniyam.com/event-notes-on-releasing-source-code-of-tamilpulavar-org/)
 
 
 ## 1000 மின்னூல்கள்
@@ -67,11 +67,9 @@ MS உதயமூர்த்தி அவர்களின் படைப்
 
 ## மென்பொருட்கள்
 
-* [Tesseract OCR மென்பொருளை பைதான் உதவியுடன் தானியக்கமாக்கல்] (https://github.com/KaniyamFoundation/ProjectIdeas/issues/94)
+* [Tesseract OCR மென்பொருளை பைதான் உதவியுடன் தானியக்கமாக்கல்](https://github.com/KaniyamFoundation/ProjectIdeas/issues/94)
 
-* [கூகுள் படிவம், கிட்ஹப் இணைப்பு](https://github.com/KaniyamFoundation/ProjectIdeas/issues/86)
-
-https://forms.gle/4yHiS2uSgH5haTCW7 இந்த படிவம் உருவாக்கி கிட்ஹப் உடன் இணைத்துள்ளோம். இங்கு புது மின்னூல்களுக்கான விவரங்களை நிரப்பினால், அவை தாமாகவே https://github.com/KaniyamFoundation/Ebooks/issues/ இங்கு பகிரப்படும்.
+* [கூகுள் படிவம், கிட்ஹப் இணைப்பு](https://github.com/KaniyamFoundation/ProjectIdeas/issues/86) https://forms.gle/4yHiS2uSgH5haTCW7 இந்த படிவம் உருவாக்கி கிட்ஹப் உடன் இணைத்துள்ளோம். இங்கு புது மின்னூல்களுக்கான விவரங்களை நிரப்பினால், அவை தாமாகவே https://github.com/KaniyamFoundation/Ebooks/issues/ இங்கு பகிரப்படும்.
 
 * [Tesseract OCR ஐ தமிழுக்கு மேம்படுத்துதல்](https://github.com/KaniyamFoundation/ProjectIdeas/issues/71)
 
