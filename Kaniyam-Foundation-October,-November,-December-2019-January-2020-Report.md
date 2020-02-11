@@ -1,8 +1,8 @@
 [Report in Tamil](https://github.com/KaniyamFoundation/Organization/wiki/%E0%AE%95%E0%AE%A3%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D-%E0%AE%85%E0%AE%B1%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B3%E0%AF%88-%E0%AE%85%E0%AE%95%E0%AF%8D%E0%AE%9F%E0%AF%8B%E0%AE%AA%E0%AE%B0%E0%AF%8D,-%E0%AE%A8%E0%AE%B5%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%B0%E0%AF%8D-2019,-%E0%AE%9C%E0%AE%A9%E0%AE%B5%E0%AE%B0%E0%AE%BF-2020-%E0%AE%AE%E0%AE%BE%E0%AE%A4-%E0%AE%85%E0%AE%B1%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%88)
 
-[Report in English](https://github.com/KaniyamFoundation/Organization/wiki/Kaniyam-Foundation-July,-August,-September-2019-Report)
+[Report in English](https://github.com/KaniyamFoundation/Organization/wiki/Kaniyam-Foundation-October,-November,-December-2019-January-2020-Report)
 
-# Kaniyam Foundation July, August, September 2019 Report
+# Kaniyam Foundation October,November,December-2019-January-2020-Report
 
 
 ![](https://user-images.githubusercontent.com/15311390/46800911-bae1df00-cd76-11e8-8850-81b05a836314.png)
@@ -18,7 +18,14 @@ To ensure that the use of Tamil language is advanced, parallel to social economi
 
 
 ## Events
-* [Hackathon on Open Source Projects for Tamil - Aug-24-2019](http://www.kaniyam.com/event-notes-open-source-projects-for-tamil-hackathon-2-saturday-august-24-2019-chennai/)
+* [Free Software Introduction at Training on Archeology](http://www.kaniyam.com/introduction-to-free-software-and-creative-commons-for-archeology/)
+
+
+
+* [Workshop on ebook making at Madurai – Dec 01, 2019] (http://www.kaniyam.com/workshop-on-ebook-making-at-madurai/)
+
+
+* [Releasing source code of tamilpulavar.org] (http://www.kaniyam.com/event-notes-on-releasing-source-code-of-tamilpulavar-org/)
 
 ## 1000 Ebooks
 Published a call for donation to buy 1000 ebooks in unicode format here - http://www.kaniyam.com/call-for-donation-to-buy-1000-books-in-unicode-format/
@@ -37,15 +44,15 @@ Thanks for all the donors.
 
 | No | Activities                        | This Month | Total | This Month Contributors                                        | 
 |-----|---------------------------------|------------|---------|------------------------------------------------------| 
-| 1   | FreeTamikEbooks.com Ebooks | 26        | 585     |   Lenin Gurusamy, suriya,S. Rajeswari, G.Sumathi, Thara, shrinivasan|
-| 2   | Kaniyam.com articles              | 46        | 858    | Divya - Haripriya - R.Asokan - S.Kuppan - P.Mahalakshmi - Muthu                      | 
-| 3   | Kaniyam.com Videos           | 5       | 56    | Khaleel, P.Mahalakshmi | 
+| 1   | FreeTamikEbooks.com Ebooks | 14       | 595     |   Lenin Gurusamy- suriya-S. Rajeswari-  shrinivasan|
+| 2   | Kaniyam.com articles              | 67        | 1020    |  R.Asokan - S.Kuppan - Khaleel - Nithya - Muthu                       | 
+| 3   | Kaniyam.com Videos           | 5       | 61    | Khaleel | 
 
 
 
 ## Tamil Wikisource
 
-Created a project page at Tamil wikisource for kaniyam contributions. Wrote about the goals, guidelines for contributors etc. 9 contributors joined so far. 36 ebooks are proofread, validated fully and released. 12 books are proofread and waiting for validation. Here is the  [List of books being worked on](https://ta.wikisource.org/s/8xzy) 
+Created a project page at Tamil wikisource for kaniyam contributions. Wrote about the goals, guidelines for contributors etc. 9 contributors joined so far. 36 ebooks are proofread, validated fully and released. 36 books are proofread and waiting for validation. Here is the  [List of books being worked on](https://ta.wikisource.org/s/8xzy) 
 
 see
 https://ta.wikisource.org/wiki/விக்கிமூலம்:கணியம்_திட்டம்
@@ -54,37 +61,23 @@ https://ta.wikisource.org/wiki/விக்கிமூலம்:கணியம
 
 
 ## Releasing Digital Works on Creative Commons License
-* Discussing with A.Marx to release his works in Creative Commons license [See here](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/28)
-
-* Dravidian Research Facebook Group released their content in CC-BY-SA License  [See here](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/27)
-
-
-* Discussing with Payanam Publishers to release their works in Creative Commons license [See here](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/15)
-
-
-* Discussing with Naveena Alezander to release his works in Creative Commons license [See here](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/26) 
  
-* Discussing with S.Dhivan to release his works in Creative Commons license [See here](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/24) 
- 
-* Meeting with Alur Sha Nawas [see here](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/23) 
- 
-* M.S.Udhayamurthy Books - Discussion  [See here](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/22) 
- 
-* Marxist Magazine - Dicsussion -  [See here](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/25) 
- 
-* Nandini devi  Discussion  -  [See here](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/21) 
+* M.S.Udhayamurthy Books - Discussion  [See here](https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues/22)  We got permission for this. Working on the documentations. 
 
 Thanks to Khaleel Jageer, Anwar for finding great content team and asking them to release their works in Creative Commons License.
 
 
 ## Software
+* [Tesseract OCR  Automating with python](https://github.com/KaniyamFoundation/ProjectIdeas/issues/94)
 
-1. Sanga Elakkiyam - Following the android app for Tamil Sangam Literature, we are working on to release a website for this. Anitha created the website.  [See here](http://www.kaniyam.com/introducing-sangaelakkiyam-org/) and [sangaelakkiyam.org](https://sangaelakkiyam.org)
+* [Connect google form and github](https://github.com/KaniyamFoundation/ProjectIdeas/issues/86) https://forms.gle/4yHiS2uSgH5haTCW7 Created this form. The details added here will be sent to https://github.com/KaniyamFoundation/Ebooks/issues/ automatically.
 
+* [Tesseract OCR - Improving Tamil Training model](https://github.com/KaniyamFoundation/ProjectIdeas/issues/71)
 
+##   Low cost ScanBox
 
-## Scanning a very old book
-'Pathartha Guna Sindamani' is an old book, released in 1888. Warrant Bala gave this book for scanning. Kalyan of greendms.in scanned the book.  [PDF is here](https://archive.org/details/20190912_20190912_0955)  [Details here](https://github.com/KaniyamFoundation/ProjectIdeas/issues/38)
+To scan books, we have created a low cost scanbox.  https://github.com/KaniyamFoundation/ProjectIdeas/issues/73 Using this we can scan using mobile phone itself.
+
 
 ##  Collecting all the nouns in Tamil
 
@@ -107,20 +100,30 @@ Contributors - Anwar (Gets the books), Lenin Gurusamy (Scan), Anwar (OCR), Thara
 
 So far 2600 pages have been proofread. [Project details are here.](https://github.com/KaniyamFoundation/Proofread-Works/issues)
 
+## Hardware Donations
+
+* 2 Laptops - David Rajamani
+* 1 tablet -  David Rajamani
+* 1 iPhone - David Rajamani
+* 2 Kindle - Vijaya Kumar
+* Scanbox - Shrinivasan
+* DSLR D70S Camera - Shrinivasan
+* 1 Laptop - Prof. Parthasarathy
+* 1 Laptop - Nithya
+
+More details are here -  https://github.com/KaniyamFoundation/ProjectIdeas/issues/84
 
 
 ## New Projects
 
 Writing the discussions about new projects here. https://github.com/KaniyamFoundation/ProjectIdeas/issues
 
-* [Getting Catalog of all books at Roja Muthiah Research Library, Chennai](https://github.com/KaniyamFoundation/ProjectIdeas/issues/81)
-* [Get all nouns from peyar.in website](https://github.com/KaniyamFoundation/ProjectIdeas/issues/79)
-* [New website to publish PDF only ebooks](https://github.com/KaniyamFoundation/ProjectIdeas/issues/77)
-* [Making Low cost ScanBox to scan books](https://github.com/KaniyamFoundation/ProjectIdeas/issues/73)
-* [Digitization of Encyclopedias](https://github.com/KaniyamFoundation/ProjectIdeas/issues/72)
-* [Create HTML websites from epub](https://github.com/KaniyamFoundation/ProjectIdeas/issues/70)
-* [Searching Tamil Medical books written by Samuel Fisk Green ](https://github.com/KaniyamFoundation/ProjectIdeas/issues/61)
-
+* [Android app to share Quotes from Kindle App](https://github.com/KaniyamFoundation/ProjectIdeas/issues/101)
+* [OCR for Tamil Inscriptions Estampages ](https://github.com/KaniyamFoundation/ProjectIdeas/issues/99)
+* [Tesseract OCR - Windows version with GUI](https://github.com/KaniyamFoundation/ProjectIdeas/issues/80)
+* [Documenting Encyclopedoa](https://github.com/KaniyamFoundation/ProjectIdeas/issues/72)
+* [epub to HTML pages](https://github.com/KaniyamFoundation/ProjectIdeas/issues/70)
+* [Searching Tamil medical books written by Samuel Fisk Green ](https://github.com/KaniyamFoundation/ProjectIdeas/issues/61)
 
 
 
@@ -129,33 +132,30 @@ Writing the discussions about new projects here. https://github.com/KaniyamFound
 
 | No | Name                       | Donation | 
 |-----|---------------------------- |-------|
-| 1   | Unknown | 500      | 
-| 2   | Unknown           | 2,000        | 
-| 3   | Balavignesh          | 3,000         | 
-| 4   | Vijaya kumar    | 10,200        |
-| 5   | Lokesh | 10,200         |
-| 6   | Ramkumar  | 3,400          |
-| 7   | Ramanathan   | 2,040          |
-| 8   | Ranjith  | 6,868          |
-| 9   | Prem Kumar   | 2,070          |
-| 10   | Ravishankar  | 1,700          |
-| 11  | Jebaraj | 1,360          |
-| 12  | Suresh | 3,400          |
-| 13  | Bharath | 10,000          |
-| 14  | Sivakumari avudaiyappan  | 2,000          |
-| 15  | Amazon Ebooks Sales Royalty   | 810          |
-| 16  | Unknown  | 500          |
-| 17  | Unknown  |   300        |
-| 18  | Vijaya Kumar  | 70,424          |
+| 1   | Unknown | 2200      | 
+| 2   | Jeyaraman          | 2,000        | 
+| 3   | Amazon ebook sales          | 460         | 
+| 4   | S. Kuppan    | 10,000        |
+| 5   | Tamilarasan Sethu | 5,000         |
+| 6   | Vijaya Kumar  | 1,54,000          |
+| 7   | Murugan  | 500         |
+| 8   | Narayanan   | 200        |
+| 9   | R. Kathirvel  | 200         |
+| 10   | S.Arunachalam  | 200          |
+| 11  | Saravana Kumar | 1,000          |
+| 12  | Arun Isaac | 1,000          |
+| 13  | Selvan Pachamuthu  | 35,580          |
+| 14  | Vedha Vedaiyan  | 7,116          |
+| 15  |  Nirmal Palanisamy| 1,420         |
+| 16  | Madhan Kumar  | 1          |
 
 
-Total - Rs 1,30,772
+Total - Rs 2,20,877
 
 Dontations - Internet Resources
 * Noolaham Foundation - server worth of Rs 350/month
 * E2E Networks  - server worth of Rs 730/month
 
-Last month balance  - Rs 1,20,995
 
 
 
@@ -163,22 +163,31 @@ Last month balance  - Rs 1,20,995
 ## Expenses
 | No | Name                       | Details | Expense | 
 |-----|---------------------------- |-------|-------|
-| 1   | Sasi | WikiSource Proofreading      | 2,915
-| 2   | Thara | Proofreading      | 24,000
-| 3   | Divya | WikiSource Proofreading      | 2,265
-| 4   | Info-farmer | WikiSource Proofreading      | 10,860
-| 5   | Arun | WikiSource Proofreading      | 3,315
-| 6   | Muthu Lakshmi | WikiSource Proofreading      | 3,085
-| 7   | Deepa Arul | WikiSource Proofreading      | 3,147
-| 8   | Anwar | WikiSource Proofreading      | 3,147
+| 1   | Tharakeswari |  Proofreading      | 32,000 |
+| 2   | Software freedom day celebration at villupuram | event     | 5,000 |
+| 3   | Tamil Hackathon | Food      | 3,000 |
+| 4   | Muthu - Payilagam | Projector Rent      | 600 |
+| 5   | Muthu Payilagam | Tea    | 300 |
+| 6   |  Muthulakshmi| WikiSource Proofreading      | 1,170 |
+| 7   | Deepa Arul | WikiSource Proofreading      | 1,170 |
+| 8   | Kaleeswari | WikiSource Proofreading      | 4,555 |
+| 9   | Sasi | WikiSource Proofreading      | 810 |
+| 10   | Yasoda | WikiSource Proofreading      | 435 |
+|11   | Divya | WikiSource Proofreading      | 545 |
+| 12  | Ramesh | WikiSource Proofreading      | 3,040 |
+| 13   | Anwar | Travel      | 1,500 |
 
 
 
 
-Total expenses  - Rs  50,587
 
 
-Total Balance - Rs 1,20,995 + Rs 1,30,772 - Rs 50,587 = Rs 2,01,180
+
+
+Total expenses  - Rs  54,125
+
+
+Total Balance - 2,94,710
 
 
 
