@@ -137,7 +137,7 @@ Writing the discussions about new projects here. https://github.com/KaniyamFound
 | 3   | Amazon ebook sales          | 460         | 
 | 4   | S. Kuppan    | 10,000        |
 | 5   | Tamilarasan Sethu | 5,000         |
-| 6   | Vijaya Kumar  | 1,54,000          |
+| 6   | Cary Tamil School, Cary, Noth Carolina, America  | 1,54,000          |
 | 7   | Murugan  | 500         |
 | 8   | Narayanan   | 200        |
 | 9   | R. Kathirvel  | 200         |
