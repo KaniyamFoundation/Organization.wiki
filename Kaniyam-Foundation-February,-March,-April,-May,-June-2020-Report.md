@@ -203,3 +203,10 @@ IFSC - UBIN0560618
 * Send your name, donation details to kaniyamfoundation@gmail.com 
 
 For more information or queries, write to -  kaniyamfoundation@gmail.com
+
+
+
+
+## Note 
+
+Due to various reasons, we missed to send monthly reports for few months. Our sincere apologies. Will send evey month henceforth. Feel free to report to us if we miss to send report every month. Thanks.
