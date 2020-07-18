@@ -178,9 +178,8 @@ Dontations - Internet Resources
 | 10   | Sasi | WikiSource Proofreading      | 1265 |
 |11   | Loganathan | WikiSource Proofreading      | 1270 |
 |12 | Tamilmunn Publishers | Advance for ebooks purchase | 50,000 | 
-
-
-Total expenses  - Rs  60,798
+|||
+||Total expenses  |Rs  60,798|
 
 
 Total Balance - Rs 2,22,635
