@@ -23,10 +23,10 @@ and open to all.
 ## Events
 * [Wikisource Edithathon](http://www.kaniyam.com/indic_wikisource_proofreadthon_experience/) 
 * [Spell4Wiki Android app creation](http://www.kaniyam.com/spell4wiki-wiktionary-androidapp/) 
-* (Free 30 days online training on Python)[http://www.kaniyam.com/free-online-python-training-in-tamil-by-payilagam/] 
-* [http://www.kaniyam.com/tamilirc-meet-2-may-8-pm-ist/] (TamilIRC monthly meet)
-* [http://www.kaniyam.com/tamil-handwritten-papers-donation-project/] (tamil-handwritten-papers-donation-project/)
-* [http://www.kaniyam.com/event-notes-wikisource-workshop-at-ssss-jain-college-chennai/] (Wikisource workshop on ssss jain college chennai)
+* [Free 30 days online training on Python](http://www.kaniyam.com/free-online-python-training-in-tamil-by-payilagam/)
+* [TamilIRC monthly meet](http://www.kaniyam.com/tamilirc-meet-2-may-8-pm-ist/])
+* [tamil-handwritten-papers-donation-project/](http://www.kaniyam.com/tamil-handwritten-papers-donation-project/)
+* [Wikisource workshop on ssss jain college chennai](http://www.kaniyam.com/event-notes-wikisource-workshop-at-ssss-jain-college-chennai/)
 * [https://goinggnu.wordpress.com/2020/06/13/spoke-about-freesoftware-and-python-in-tamil-video/] (talk-about-freesoftware-and-python-in-tamil-video/)
 * [https://goinggnu.wordpress.com/2020/05/16/indic-wiki-stats-as-grafana-dashboard-wikimedia-remote-hackathon-2020/] (Indic Wiki stats as grafana dashboard – wikimedia remote hackathon 2020)
 * [https://www.youtube.com/watch?v=bMNELX3LqBg] (How to create story books for kids using storyweaver.org.in ? Video in Tamil - For OpenPublishingFest.org)
