@@ -33,7 +33,7 @@ and open to all.
 * [https://www.youtube.com/watch?v=CmjvrqrvEe8] (Introduction to creative commons license - Video in Tamil - For OpenPublishingFest.org)
 * [https://www.youtube.com/watch?v=DWpTue4KGv4] (How to create ebooks for FreeTamilEbooks.com ? - Video in Tamil - For OpenPublishingFest.org)
 * [https://www.youtube.com/watch?v=PyISjYw7zxA] (How to make a low cost scanbox? - Video in Tamil - For OpenPublishingFest.org)
-* [goinggnu.wordpress.com/category/spellchecker/] (Building Open Source Tamil Spellchecker)
+* (Building Open Source Tamil Spellchecker](http://goinggnu.wordpress.com/category/spellchecker/)
 
 
 
