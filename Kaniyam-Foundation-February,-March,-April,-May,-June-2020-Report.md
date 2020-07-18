@@ -194,7 +194,7 @@ Donations and expense details are documented [in this sheet](https://docs.google
 
 Kaniyam Foundation \
 Account Number : 606 1010 100 502 79 \
-Union Bank Of India \ 
+Union Bank Of India \
 West Tambaram, Chennai \
 IFSC - UBIN0560618
 
