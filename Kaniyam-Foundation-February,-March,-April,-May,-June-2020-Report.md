@@ -61,10 +61,8 @@ Thanks for all the donors.
 
 ## Activities
 
-
-
 | No | Activities | This Month | Total | This Month Contributors |
-|----------------------------------------------------------------------------------------------------------- | 
+|-----|------------|-----------|-------|------------------------------------------------------------------------ | 
 | 1 | FreeTamikEbooks.com Ebooks | 56 | 653 | Lenin Gurusamy-  Rajeswari- shrinivasan - Naveenraj - Tamilselvan | 
 | 2 | Kaniyam.com articles | 68 | 1090 | R.Asokan - S.Kuppan - Khaleel - Muthu |
 | 3 | Kaniyam.com Videos | 5 | 66 | Khaleel, Shrinivasan, Lenin Gurusamy |
