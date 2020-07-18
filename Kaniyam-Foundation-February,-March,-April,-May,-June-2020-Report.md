@@ -27,12 +27,12 @@ and open to all.
 * [TamilIRC monthly meet](http://www.kaniyam.com/tamilirc-meet-2-may-8-pm-ist/])
 * [tamil-handwritten-papers-donation-project/](http://www.kaniyam.com/tamil-handwritten-papers-donation-project/)
 * [Wikisource workshop on ssss jain college chennai](http://www.kaniyam.com/event-notes-wikisource-workshop-at-ssss-jain-college-chennai/)
-* [talk-about-freesoftware-and-python-in-tamil-video/] (https://goinggnu.wordpress.com/2020/06/13/spoke-about-freesoftware-and-python-in-tamil-video/)
-* [Indic Wiki stats as grafana dashboard – wikimedia remote hackathon 2020] (https://goinggnu.wordpress.com/2020/05/16/indic-wiki-stats-as-grafana-dashboard-wikimedia-remote-hackathon-2020/)
-* [How to create story books for kids using storyweaver.org.in ? Video in Tamil - For OpenPublishingFest.org] (https://www.youtube.com/watch?v=bMNELX3LqBg)
-* [Introduction to creative commons license - Video in Tamil - For OpenPublishingFest.org] (https://www.youtube.com/watch?v=CmjvrqrvEe8)
-* [How to create ebooks for FreeTamilEbooks.com ? - Video in Tamil - For OpenPublishingFest.org] (https://www.youtube.com/watch?v=DWpTue4KGv4)
-* [How to make a low cost scanbox? - Video in Tamil - For OpenPublishingFest.org] (https://www.youtube.com/watch?v=PyISjYw7zxA)
+* [talk-about-freesoftware-and-python-in-tamil-video/](https://goinggnu.wordpress.com/2020/06/13/spoke-about-freesoftware-and-python-in-tamil-video/)
+* [Indic Wiki stats as grafana dashboard – wikimedia remote hackathon 2020](https://goinggnu.wordpress.com/2020/05/16/indic-wiki-stats-as-grafana-dashboard-wikimedia-remote-hackathon-2020/)
+* [How to create story books for kids using storyweaver.org.in ? Video in Tamil - For OpenPublishingFest.org](https://www.youtube.com/watch?v=bMNELX3LqBg)
+* [Introduction to creative commons license - Video in Tamil - For OpenPublishingFest.org](https://www.youtube.com/watch?v=CmjvrqrvEe8)
+* [How to create ebooks for FreeTamilEbooks.com ? - Video in Tamil - For OpenPublishingFest.org](https://www.youtube.com/watch?v=DWpTue4KGv4)
+* [How to make a low cost scanbox? - Video in Tamil - For OpenPublishingFest.org](https://www.youtube.com/watch?v=PyISjYw7zxA)
 * [Building Open Source Tamil Spellchecker](http://goinggnu.wordpress.com/category/spellchecker/)
 
 
