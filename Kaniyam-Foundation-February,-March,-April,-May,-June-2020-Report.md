@@ -81,12 +81,12 @@ see
 https://ta.wikisource.org/wiki/விக்கிமூலம்:கணியம்_திட்டம்
 
 # Software
-* [https://github.com/Parathantl/tesseract_gui/releases](Tesseract GUI for Windows)
-* [https://github.com/tshrinivasan/indicwiki_stats_exporter](Indic Wiki Stats Exporter for Prometheus/Grafana)
-* [https://github.com/manimaran96/Spell4Wiki](Spell4Wiki - Android app to spell and record words)
-* [https://github.com/KaniyamFoundation/ProjectIdeas/issues/80](Windows GUI application for Tesseract OCR) 
-* [https://github.com/KaniyamFoundation/ProjectIdeas/issues/31](Twitter bot to share one new tamil word with meaning, daily] 
-* [https://github.com/KaniyamFoundation/ProjectIdeas/issues/108](Twitter bot to share one Kuronthogai poem daily] 
+* [Tesseract GUI for Windows](https://github.com/Parathantl/tesseract_gui/releases)
+* [Indic Wiki Stats Exporter for Prometheus/Grafana](https://github.com/tshrinivasan/indicwiki_stats_exporter)
+* [Spell4Wiki - Android app to spell and record words](https://github.com/manimaran96/Spell4Wiki)
+* [Windows GUI application for Tesseract OCR](https://github.com/KaniyamFoundation/ProjectIdeas/issues/80) 
+* [Twitter bot to share one new tamil word with meaning, daily](https://github.com/KaniyamFoundation/ProjectIdeas/issues/31) 
+* [Twitter bot to share one Kuronthogai poem daily](https://github.com/KaniyamFoundation/ProjectIdeas/issues/108) 
 
 # Low cost ScanBox
 
