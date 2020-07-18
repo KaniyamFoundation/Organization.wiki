@@ -146,7 +146,7 @@ Writing the discussions about new projects here. https://github.com/KaniyamFound
 
 
 
-* This month Donors
+# This month Donors
 
 
 | No | Name | Donation |
@@ -157,7 +157,8 @@ Writing the discussions about new projects here. https://github.com/KaniyamFound
 | 4   | Shanmugam    | 200        |
 | 5 | Amazon ebook sale | 690         |
 | 6 | Sababathy | 660 |
-Total - Rs 9,151
+|||
+||Total | Rs 9,151|
 
 Dontations - Internet Resources
 * Noolaham Foundation - server worth of Rs 350/month
