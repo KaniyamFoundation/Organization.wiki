@@ -21,9 +21,9 @@ and open to all.
 
 
 ## Events
-* [http://www.kaniyam.com/indic_wikisource_proofreadthon_experience/] (Wikisource Edithathon)
-* [http://www.kaniyam.com/spell4wiki-wiktionary-androidapp/] (Spell4Wiki Android app creation)
-* [http://www.kaniyam.com/free-online-python-training-in-tamil-by-payilagam/] (Free 30 days online training on Python)
+* ![http://www.kaniyam.com/indic_wikisource_proofreadthon_experience/] (Wikisource Edithathon)
+* ![http://www.kaniyam.com/spell4wiki-wiktionary-androidapp/] (Spell4Wiki Android app creation)
+* ![http://www.kaniyam.com/free-online-python-training-in-tamil-by-payilagam/] (Free 30 days online training on Python)
 * [http://www.kaniyam.com/tamilirc-meet-2-may-8-pm-ist/] (TamilIRC monthly meet)
 * [http://www.kaniyam.com/tamil-handwritten-papers-donation-project/] (tamil-handwritten-papers-donation-project/)
 * [http://www.kaniyam.com/event-notes-wikisource-workshop-at-ssss-jain-college-chennai/] (Wikisource workshop on ssss jain college chennai)
