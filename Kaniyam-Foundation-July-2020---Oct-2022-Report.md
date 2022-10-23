@@ -1,7 +1,7 @@
 
 [Report in Tamil](https://github.com/KaniyamFoundation/Organization/wiki/%E0%AE%95%E0%AE%A3%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D-%E0%AE%85%E0%AE%B1%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B3%E0%AF%88-%E0%AE%AA%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%B0%E0%AE%B5%E0%AE%B0%E0%AE%BF,-%E0%AE%AE%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%9A%E0%AF%8D,-%E0%AE%8F%E0%AE%AA%E0%AF%8D%E0%AE%B0%E0%AE%B2%E0%AF%8D,-%E0%AE%AE%E0%AF%87,-%E0%AE%9A%E0%AF%82%E0%AE%A9%E0%AF%8D--2020-%E0%AE%AE%E0%AE%BE%E0%AE%A4-%E0%AE%85%E0%AE%B1%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%88)
 
-[Report in English](https://github.com/KaniyamFoundation/Organization/wiki/Kaniyam-Foundation-February,-March,-April,-May,-June-2020-Report)
+[Report in English](https://github.com/KaniyamFoundation/Organization/wiki/Kaniyam-Foundation-July-2020---Oct-2022-Report)
 
 # Kaniyam Foundation July 2020 - Oct 2022 Report
 
@@ -44,7 +44,7 @@ and open to all.
 ## Activities
 
 | No | Activities |  Total | 
-|-----|------------|-----------|-------|
+|-----|------------|-----------|
 | 1 | FreeTamikEbooks.com Ebooks   | 791|
 | 2 | Kaniyam.com articles |  1466 | 
 | 3 | Tamil Linux Community Videos | 60 | 
@@ -77,6 +77,7 @@ At 2020, Started Tamil Open Source Conference as Online Event. At 2022, conducte
 ## Accounts
 
 Total Donations - 8,00,441
+
 Total Expenses - 7,62,845
 
 Total Balance - Rs 37,596
