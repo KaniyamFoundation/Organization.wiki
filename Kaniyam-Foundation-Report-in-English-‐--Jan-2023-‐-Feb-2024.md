@@ -10,7 +10,7 @@ English](https://github.com/KaniyamFoundation/Organization/wiki/Kaniyam-Foundati
 # Kaniyam Foundation 2023 Report
 
 
-![](https://user-images.githubusercontent.com/15311390/46800911-bae1df00-cd76-11e8-8850-81b05a836314.png)
+![](https://raw.githubusercontent.com/KaniyamFoundation/Organization/master/kaniyam-foundation-logo-en.jpg)
 
 ## Vision
 
