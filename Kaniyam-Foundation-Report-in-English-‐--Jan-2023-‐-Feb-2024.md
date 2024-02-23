@@ -174,7 +174,7 @@ For more information or queries, write to -
 kaniyamfoundation@gmail.com
 
 
-
+Thanks for all the contributors. If you can contribute the activities above, please write to us.
 
 ## Note
 
