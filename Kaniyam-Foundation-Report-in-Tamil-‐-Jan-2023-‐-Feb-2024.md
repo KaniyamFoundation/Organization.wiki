@@ -26,14 +26,14 @@
 
 
 
-- [Tamil Open Source Conf 2023](https://tossconf23.kaniyam.com/)
+- [தமிழ் கட்டற்ற மென்பொருள் மாநாடு](https://tossconf23.kaniyam.com/)
 
 - [FreeTamilEbooks.com பங்களிப்பாளர் இணையவழி நேர்காணல்](https://www.youtube.com/watch?v=YKZB_wTfC0I&list=PL0vwHm0AGyYPVEGzmlpgdIgDfzRyICjvQ&ab_channel=TamilLinuxCommunity)
 
 - [இணைய வழி DevOps அறிமுகம் தொடர் வகுப்பு](https://www.kaniyam.com/online-training-on-devops-introduction/)
 
 
-- [weekly news in tamil](https://www.youtube.com/watch?v=_hARrlrJBxg&list=PL0vwHm0AGyYOWu11822eqm2boU3-DSK28)
+- [FOSS உலகின் வாராந்திர செய்திகள்](https://www.youtube.com/watch?v=_hARrlrJBxg&list=PL0vwHm0AGyYOWu11822eqm2boU3-DSK28)
 
 - [வா நண்பா DSA படிக்கலாம் - இணைய வழி தொடர் வகுப்பு ](https://www.youtube.com/watch?v=pvVsnpYDqh8&list=PLiutOxBS1MiyuqZfRH-NGv2GcbIn1mmZ2)
 
@@ -58,20 +58,134 @@
 
 - [இலவச இணையவழி React வகுப்புகள் ](https://kaniyam.com/react-training/)
 
+## செயல்கள்
+
+| எண் | செயல்கள்                        | மொத்தம் | 
+|-----|------------|-----------|-------------------|
+| 1 | FreeTamikEbooks.com மின்னூல்கள்   | 857|  
+| 2 | Kaniyam.com கட்டுரைகள் |  1746 | 
+| 3 | Tamil Linux Community காணொளிகள் | 107 |
+| 4 | Kaniyam Foundation காணொளிகள் | 116 |
+| 5 | Tamil Linux Community உரையாடல்கள் | 5500 | 
+
+
+## கணியம் தளத்தில் நிறைவு பெற்ற தொடர்கள்
+
+பின்வரும் தொடர்கள் கணியம் தளத்தில் வெளியிடப்பட்டு நிறைவு பெற்றன. விரைவில் மின்னூலாக்கி வெளியிடுவோம்.
+
+- [எளிய தமிழில் 3D Printing](https://www.kaniyam.com/category/3d-printing/)
+
+
+- [பேராலயமும் சந்தையும்](https://www.kaniyam.com/the-cathedral-and-the-bazaar/)
 
 
 
 
-    கடவூர் மணி மாறன்
-    மஞ்சை வசந்தன்
-    எச்.முஜீப் ரஹ்மான்
-    கிருஷ்ண பிரசாத்
-    இந்தியா யுனைடட்
-    தமிழண்ணல்
-    வே.வே. ஆனை முத்து
-    பாத்திமா மைந்தன்
-    அறந்தை நாராயணன்
-    செல்வேந்திரன்
-    தாழை மதியவன்
-    பெரு முருகன்
+## Digitization of Soviet Books and Old Small Magazines
+
+With a colloboration from University of Toronto, Scarborough Campus (UTSC), we are doing a digitization of Soviet Russia books and old abandoned Tamil Small Magazines.
+So far scanned 187 Soviet Russia books and 500 Magazines.
+Will publish them all once they are verified for quality.
+
+
+
+
+## Forums.TamilLinuxCommunity.org
+
+TamilLinuxCommnity என்ற குழுவை யுடியூப் சேனலாகத் தொடங்கி, பின் டெலிகிராம் குழுவாகவும் உருவாக்கினோம். ஆனால் டெலிகிராமின் உரையாடல்கள் பொதுவில் இல்லை என்பதால், https://Forums.TamilLinuxCommunity.org என்ற உரையாடல் களத்தை தொடங்கினோம். தமிழில் கட்டற்ற மென்பொருள் பற்றி கேள்வி கேட்கவும், பதில் தரவும் ஏதுவான சிறந்த களமாக உள்ளது.
+
+
+
+
+## தமிழ் கட்டற்ற மென்பொருள் மாநாடு 2020, 2022, 2023
+
+முதல் தமிழ் கட்டற்ற மென்பொருள் மாநாட்டை 2020 ல் இணைய வழியில் நடத்தினோம். இரண்டாவது மாநாட்டை 2022 ல் நேரடி நிகழ்வாக நடத்தினோம். விவரங்களுக்கு  https://TossConf22.kaniyam.com
+
+கட்டற்ற மென்பொருள் மாநாடு  2023 பல்வேறு அமைப்புகளுடன் இணைந்து நேரடி, இணைய நிகழ்வுகளுடன் சிறப்பாக நடந்தது..
+https://TossConf23.kaniyam.com
+
+
+## கிரியேட்டிவ் காமன்சு ( Creative Commons ) உரிமையில் நூல்களைப் பெறுதல்
+
+பல்வேறு நூலாசிரியர்களை சந்தித்து அவர்களிடம் கிரியேட்டிவ் காமன்சு உரிமை பற்றி விளக்கி, அவர்களது படைப்புகளை கிரியேட்டிவ் காமன்சு உரிமையில் தரக் கோருகிறோம்.
+
+பலரும் மனமுவந்து தமது படைப்புகளை உலகத் தமிழர் அனைவருக்கும் கொடையாக அளிக்கின்றனர்.
+
+விவரங்களை இங்கே பதிவு செய்கிறோம்.
+https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues
+
+சென்ற ஆண்டு கண்ட எழுத்தாளர்கள்
+- கடவூர் மணி மாறன்
+- மஞ்சை வசந்தன்
+- எச்.முஜீப் ரஹ்மான்
+- கிருஷ்ண பிரசாத்
+- இந்தியா யுனைடட்
+- தமிழண்ணல்
+- வே.வே. ஆனை முத்து
+- பாத்திமா மைந்தன்
+- அறந்தை நாராயணன்
+- செல்வேந்திரன்
+- தாழை மதியவன்
+- பெரு முருகன்
+
+
+## Website with Ebooks of Prof. Tho. Paramasivan
+
+Released all ebooks of Prof. Tho. Paramasivan here - https://thopa.FreeTamilEbooks.com
+more details here - https://kaniyam.com/ebooks-portal-for-tho-paramasivan-books/
+
+## Emacs Video tutorial Series in Tamil
+
+Emacs is one of the oldest, power full text editor.
+Thanga Ayanar published 11 part videos on emacs in Tamil for the first time in the emacs history.
+See the videos here - https://www.youtube.com/watch?v=VQCYGoC5uqg&list=PL0vwHm0AGyYP8yg0DZc8ApOEI7mw75U70
+
+
+
+## Accounts
+
+From Oct 2018 to Till date
+
+Total Donations - Rs 9,83,071
+
+Total Expenses - Rs 8,84,898
+
+Total Balance - Rs 98,173
+
+
+
+Donations and expense details are documented [in this
+sheet](https://docs.google.com/spreadsheets/d/1zBXZzjYP_WKfm4y3EpTYw5yOTOeA-sSp8mcNjjNAUe0/edit#gid=0)
+
+
+
+
+## Bank account details
+
+
+Kaniyam Foundation \
+Account Number : 606 1010 100 502 79 \
+Union Bank Of India \
+West Tambaram, Chennai \
+IFSC - UBIN0560618
+
+ Please send your donations to this account to support activities of Kaniyam Foundation
+ Send your name, donation details to kaniyamfoundation@gmail.com 
+
+For more information or queries, write to -
+kaniyamfoundation@gmail.com
+
+
+
+
+## Note
+
+Due to various reasons, we missed to send monthly reports for few
+months. Our sincere apologies. Will send every month henceforth. Feel
+free to report to us if we miss to send report every month. Thanks.
+
+
+
+
+
 
