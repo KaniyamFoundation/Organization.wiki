@@ -69,30 +69,23 @@ To ensure that the use of Tamil language is advanced, parallel to social economi
 |  4 | Kaniyam Foundation Videos                |   116 |
 |  4 | Tamil Linux Community Discussion posts   |  5500 |
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
 
 
 
-## Kaniyam.com series
+## Completed Kaniyam.com series
 
 [Introduction to 3D Printing in Tamil](https://www.kaniyam.com/category/3d-printing/)
-எளிய தமிழில் 3D Printing
-Completed
+
 
 [Cathedral and Bazaar in Tamil](https://www.kaniyam.com/the-cathedral-and-the-bazaar/)
-பேராலயமும் சந்தையும் 2. பேராலயமும் சந்தையும்
-completed
+
 
 
 
 ## Digitization of Soviet Books and Old Small Magazines
 
-With a colloboration from University of Toronto, Scarborough Campus (UTSC), we are doing a digitization of Soviet Russia books and old abondanded Tamil Small Magazines.
-So far scanned 180 Soviet Russia books and 340 Magazines.
+With a colloboration from University of Toronto, Scarborough Campus (UTSC), we are doing a digitization of Soviet Russia books and old abandoned Tamil Small Magazines.
+So far scanned 187 Soviet Russia books and 500 Magazines.
 Will publish them all once they are verified for quality.
 
 
@@ -111,13 +104,28 @@ At 2020, Started Tamil Open Source Conference as Online Event. At
 2022, conducted the second event as in person
 event. https://TossConf22.kaniyam.com
 
-TossConf 2023 is conducted with various online and offline event, with a colloboration of various FOSS organizations in Tamilnadu.
+TossConf 2023 is conducted with various online and offline event, with a collaboration of various FOSS organizations in Tamilnadu.
 https://TossConf23.kaniyam.com
 
 
 ## CreativeCommons Announcements
 
-List the recent authors we met and got the CC announcements
+List the recent authors we met and and trying to get them in Creative Commons License
+- கடவூர் மணி மாறன்
+- மஞ்சை வசந்தன்
+- எச்.முஜீப் ரஹ்மான்
+- கிருஷ்ண பிரசாத்
+- இந்தியா யுனைடட்
+- தமிழண்ணல்
+- வே.வே. ஆனை முத்து
+- பாத்திமா மைந்தன்
+- அறந்தை நாராயணன்
+- செல்வேந்திரன்
+- தாழை மதியவன்
+- பெரு முருகன்
+ 
+All details are here
+https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues
 
 ## Website with Ebooks of Prof. Tho. Paramasivan
 
@@ -126,7 +134,7 @@ more details here - https://kaniyam.com/ebooks-portal-for-tho-paramasivan-books/
 
 ## Emacs Video tutorial Series in Tamil
 
-Emacs is one of the oldest, powerfull text editor.
+Emacs is one of the oldest, power full text editor.
 Thanga Ayanar published 11 part videos on emacs in Tamil for the first time in the emacs history.
 See the videos here - https://www.youtube.com/watch?v=VQCYGoC5uqg&list=PL0vwHm0AGyYP8yg0DZc8ApOEI7mw75U70
 
@@ -171,6 +179,6 @@ kaniyamfoundation@gmail.com
 ## Note
 
 Due to various reasons, we missed to send monthly reports for few
-months. Our sincere apologies. Will send evey month henceforth. Feel
+months. Our sincere apologies. Will send every month henceforth. Feel
 free to report to us if we miss to send report every month. Thanks.
 
