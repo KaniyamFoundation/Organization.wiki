@@ -127,8 +127,6 @@ https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues
 - தாழை மதியவன்
 - பெரு முருகன்
 
-
-## Website with Ebooks of Prof. Tho. Paramasivan
 ## பேராசிரியர் தொ. பரமசிவன் அவர்களின் மின்னூல்களுக்கான வலைத்தளம்
 
 பேராசிரியர் தொ. பரமசிவன் அவர்களின் 
