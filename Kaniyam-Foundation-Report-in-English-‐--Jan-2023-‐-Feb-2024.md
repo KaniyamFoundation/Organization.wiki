@@ -28,20 +28,19 @@ To ensure that the use of Tamil language is advanced, parallel to social economi
 [Tamil Open Source Conf 2023](https://tossconf23.kaniyam.com/)
 
 [Online Interview of FreeTamilEbooks.com Writers](https://www.youtube.com/watch?v=YKZB_wTfC0I&list=PL0vwHm0AGyYPVEGzmlpgdIgDfzRyICjvQ&ab_channel=TamilLinuxCommunity)
-FreeTamilEbooks.com பங்களிப்பாளர் இணையவழி நேர்காணல்
+
 [Online DevOps Training](https://www.kaniyam.com/online-training-on-devops-introduction/)
-இணைய வழி DevOps அறிமுகம் தொடர் வகுப்பு
+
 
 [weekly news in tamil](https://www.youtube.com/watch?v=_hARrlrJBxg&list=PL0vwHm0AGyYOWu11822eqm2boU3-DSK28)
 
-[வா நண்பா DSA படிக்கலாம் - இணைய வழி தொடர் வகுப்பு](https://www.youtube.com/watch?v=pvVsnpYDqh8&list=PLiutOxBS1MiyuqZfRH-NGv2GcbIn1mmZ2)
 [Online Training Series on Data Structures and Algorithms ](https://www.youtube.com/watch?v=pvVsnpYDqh8&list=PLiutOxBS1MiyuqZfRH-NGv2GcbIn1mmZ2)
 
-- Online training for Shell Scripting
-[Shell script இணைய வழி பட்டறை]
+Online training for Shell Scripting
 
-- Online training for Git
-[கிட் – கற்கலாம் வாங்க]
+
+Online training for Git
+
 
 [Libre Office Testng Hackathon](https://kaniyam.com/libreoffice-hackathon-payilagam/)
 [லிப்ரேஆபிஸ் டெஸ்டிங் ஹேக்கத்தான்](https://kaniyam.com/libreoffice-hackathon-payilagam/)
