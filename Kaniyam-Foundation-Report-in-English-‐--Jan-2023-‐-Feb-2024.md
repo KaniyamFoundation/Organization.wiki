@@ -63,11 +63,11 @@ To ensure that the use of Tamil language is advanced, parallel to social economi
 
 | No | Activities                               | Total |
 |----+------------------------------------------+-------|
-|  1 | FreeTamikEbooks.com Ebooks               |   857 |
+|  1 | FreeTamikEbooks.com Ebooks               |   857 
 |  2 | Kaniyam.com articles                     |  1746 |
-|  3 | Tamil Linux Community Videos             |   107 |
+|  3 | Tamil Linux Community Videos             |   107 
 |  4 | Kaniyam Foundation Videos                |   116 |
-|  4 | Tamil Linux Community Discussion posts   |  5500 |
+|  4 | Tamil Linux Community Discussion posts   |  5500 
 
 
 ## Kaniyam.com series
