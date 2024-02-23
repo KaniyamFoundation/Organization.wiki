@@ -111,18 +111,18 @@ https://TossConf23.kaniyam.com
 ## CreativeCommons Announcements
 
 List the recent authors we met and and trying to get them in Creative Commons License
-- கடவூர் மணி மாறன்
-- மஞ்சை வசந்தன்
-- எச்.முஜீப் ரஹ்மான்
-- கிருஷ்ண பிரசாத்
-- இந்தியா யுனைடட்
-- தமிழண்ணல்
-- வே.வே. ஆனை முத்து
-- பாத்திமா மைந்தன்
-- அறந்தை நாராயணன்
-- செல்வேந்திரன்
-- தாழை மதியவன்
-- பெரு முருகன்
+- Kadavur Manimaran
+- Manjai Vasanthan
+- H. Mujif Rahman
+- Krishna Prasath
+- United India
+- Thamizhannal
+- Ve. Aanai Muthu
+- Fathima Mainthan
+- Arandhai Narayanan
+- Selventhiran
+- Thazhai Mathiyavan
+- Peru Murugan
  
 All details are here
 https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues
