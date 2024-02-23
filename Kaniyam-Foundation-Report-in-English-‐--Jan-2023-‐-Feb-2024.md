@@ -25,43 +25,38 @@ To ensure that the use of Tamil language is advanced, parallel to social economi
 ## Events
 
 
-[Tamil Open Source Conf 2023](https://tossconf23.kaniyam.com/)
+- [Tamil Open Source Conf 2023](https://tossconf23.kaniyam.com/)
 
-[Online Interview of FreeTamilEbooks.com Writers](https://www.youtube.com/watch?v=YKZB_wTfC0I&list=PL0vwHm0AGyYPVEGzmlpgdIgDfzRyICjvQ&ab_channel=TamilLinuxCommunity)
+- [Online Interview of FreeTamilEbooks.com Writers](https://www.youtube.com/watch?v=YKZB_wTfC0I&list=PL0vwHm0AGyYPVEGzmlpgdIgDfzRyICjvQ&ab_channel=TamilLinuxCommunity)
 
-[Online DevOps Training](https://www.kaniyam.com/online-training-on-devops-introduction/)
-
-
-[weekly news in tamil](https://www.youtube.com/watch?v=_hARrlrJBxg&list=PL0vwHm0AGyYOWu11822eqm2boU3-DSK28)
-
-[Online Training Series on Data Structures and Algorithms ](https://www.youtube.com/watch?v=pvVsnpYDqh8&list=PLiutOxBS1MiyuqZfRH-NGv2GcbIn1mmZ2)
-
-Online training for Shell Scripting
+- [Online DevOps Training](https://www.kaniyam.com/online-training-on-devops-introduction/)
 
 
-Online training for Git
+- [weekly news in tamil](https://www.youtube.com/watch?v=_hARrlrJBxg&list=PL0vwHm0AGyYOWu11822eqm2boU3-DSK28)
 
+- [Online Training Series on Data Structures and Algorithms ](https://www.youtube.com/watch?v=pvVsnpYDqh8&list=PLiutOxBS1MiyuqZfRH-NGv2GcbIn1mmZ2)
 
-[Libre Office Testng Hackathon](https://kaniyam.com/libreoffice-hackathon-payilagam/)
-[லிப்ரேஆபிஸ் டெஸ்டிங் ஹேக்கத்தான்](https://kaniyam.com/libreoffice-hackathon-payilagam/)
+- Online training for Shell Scripting
 
-[Digital Tamil Studies - Vistual Symposuim by UTSC, Canada -  2023](https://kaniyam.com/digital-tamil-studies-virtual-symposium-january-21-2023/)
+- Online training for Git
 
-[எண்ணிமத் தமிழியல் மெய்நிகர் கருத்தரங்கு 2023](https://kaniyam.com/digital-tamil-studies-virtual-symposium-january-21-2023/)
+- [Libre Office Testing Hackathon](https://kaniyam.com/libreoffice-hackathon-payilagam/)
 
-[கணித்தமிழ் 24 மாநாடு - சிற்றரங்கு
+- [Digital Tamil Studies - Virtual Symposium by UTSC, Canada -  2023](https://kaniyam.com/digital-tamil-studies-virtual-symposium-january-21-2023/)
 
-கணியம் அறக்கட்டளை கனடா கிளை தொடங்கப் பட்டது (https://kaniyam.com/kaniyam-foundation-is-now-in-canada-too/)
+- [Stall at KaniTamil24 Conference](https://photos.app.goo.gl/pvyrsfTqxhoFzdX6A)
 
-ரொறன்ரோ பல்கலைக்கழகம் ஸ்காபரோ எண்ணிமத் தமிழியல் மெய்நிகர் கருத்தரங்கு 2024 (https://kaniyam.com/digital-tamil-studies-virtual-symposium-feb-10-2024/)
+- [Kaniyam Foundation Canada is Registered](https://kaniyam.com/kaniyam-foundation-is-now-in-canada-too/)
 
-இணைய வழி GNU/Linux அறிமுக வகுப்பு (https://kaniyam.com/linux-course-feb-2024/)
+- [Digital Tamil Studies - Virtual Symposium by UTSC, Canada -  2024](https://kaniyam.com/digital-tamil-studies-virtual-symposium-feb-10-2024/)
 
-கனடாவில் தமிழில் பைத்தான் நிரல் பயிற்சி  (https://kaniyam.com/python-training-in-tamil-in-canada/)
+- [Online Training on GNU/Linux](https://kaniyam.com/linux-course-feb-2024/)
 
-கிட்லேப் யூடியூப் நேரலை வகுப்புகள் (https://kaniyam.com/online-training-on-gitlab/)
+- [Python training at Scarborough, Canada](https://kaniyam.com/python-training-in-tamil-in-canada/)
 
-இலவச இணையவழி React வகுப்புகள் – தமிழில் (https://kaniyam.com/react-training/)
+- [Online training on Gitlab](https://kaniyam.com/online-training-on-gitlab/)
+
+- [Online training on React JS](https://kaniyam.com/react-training/)
 
 
 ## Activities
