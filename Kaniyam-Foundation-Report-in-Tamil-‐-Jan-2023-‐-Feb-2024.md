@@ -81,18 +81,17 @@
 
 
 
-## Digitization of Soviet Books and Old Small Magazines
+## சோவியத் ரஷ்யா நூல்கள் , சிற்றிதழ்களைமின்னூலாக்குதல்
 
-With a colloboration from University of Toronto, Scarborough Campus (UTSC), we are doing a digitization of Soviet Russia books and old abandoned Tamil Small Magazines.
-So far scanned 187 Soviet Russia books and 500 Magazines.
-Will publish them all once they are verified for quality.
+ரொறன்ரோ பல்கலைக்கழகம் ஸ்காபரோ, கனடா உடன் இணைந்து 'சோவியத் ரஷ்யா நூல்கள் , சிற்றிதழ்களை மின்னூலாக்குதல்' என்ற திட்டத்தை முன்னெடுத்துள்ளோம்.
 
+இது வரை 187 சோவியத் ரஷ்யா நூல்களையும் , 500 சிற்றிதழ்களையும் மின் வருடல் செய்து மின்னூலாக்கியுள்ளோம். அவற்றின் மீ விவரங்களை சேர்த்து விரைவில் வெளியிடுவோம்.
 
 
 
 ## Forums.TamilLinuxCommunity.org
 
-TamilLinuxCommnity என்ற குழுவை யுடியூப் சேனலாகத் தொடங்கி, பின் டெலிகிராம் குழுவாகவும் உருவாக்கினோம். ஆனால் டெலிகிராமின் உரையாடல்கள் பொதுவில் இல்லை என்பதால், https://Forums.TamilLinuxCommunity.org என்ற உரையாடல் களத்தை தொடங்கினோம். தமிழில் கட்டற்ற மென்பொருள் பற்றி கேள்வி கேட்கவும், பதில் தரவும் ஏதுவான சிறந்த களமாக உள்ளது.
+TamilLinuxCommnity என்ற குழுவை யுடியூப் சேனலாகத் தொடங்கி, பின் டெலிகிராம் குழுவாகவும் உருவாக்கினோம். ஆனால் டெலிகிராமின் உரையாடல்கள் பொதுவில் இல்லை என்பதால், https://Forums.TamilLinuxCommunity.org என்ற உரையாடல் களத்தை தொடங்கினோம். தமிழில் கட்டற்ற மென்பொருள் பற்றி கேள்வி கேட்கவும், பதில் தரவும் ஏதுவான சிறந்த களமாக உள்ளது. இதுவரை 5,500+ உரையாடல்கள் நடந்துள்ளன. இத்தளம் நுட்பங்களுக்கான ஒரு சிறந்த உரையாடல் களமாகப் பங்களித்து வருகிறது.
 
 
 
