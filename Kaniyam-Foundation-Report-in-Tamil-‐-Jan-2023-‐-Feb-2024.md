@@ -81,7 +81,7 @@
 
 
 
-## சோவியத் ரஷ்யா நூல்கள் , சிற்றிதழ்களைமின்னூலாக்குதல்
+## சோவியத் ரஷ்யா நூல்கள் , சிற்றிதழ்களை மின்னூலாக்குதல்
 
 ரொறன்ரோ பல்கலைக்கழகம் ஸ்காபரோ, கனடா உடன் இணைந்து 'சோவியத் ரஷ்யா நூல்கள் , சிற்றிதழ்களை மின்னூலாக்குதல்' என்ற திட்டத்தை முன்னெடுத்துள்ளோம்.
 
@@ -129,62 +129,51 @@ https://github.com/KaniyamFoundation/CreativeCommonsAnnouncements/issues
 
 
 ## Website with Ebooks of Prof. Tho. Paramasivan
+## பேராசிரியர் தொ. பரமசிவன் அவர்களின் மின்னூல்களுக்கான வலைத்தளம்
 
-Released all ebooks of Prof. Tho. Paramasivan here - https://thopa.FreeTamilEbooks.com
-more details here - https://kaniyam.com/ebooks-portal-for-tho-paramasivan-books/
+பேராசிரியர் தொ. பரமசிவன் அவர்களின் 
+மின்னூல்களைத் தொகுத்து தனி வலைத்தளமாக வெளியிட்டுள்ளோம். காண்க - https://thopa.FreeTamilEbooks.com
 
-## Emacs Video tutorial Series in Tamil
+மேலதிக விவரங்களுக்கு - https://kaniyam.com/ebooks-portal-for-tho-paramasivan-books/
 
-Emacs is one of the oldest, power full text editor.
-Thanga Ayanar published 11 part videos on emacs in Tamil for the first time in the emacs history.
-See the videos here - https://www.youtube.com/watch?v=VQCYGoC5uqg&list=PL0vwHm0AGyYP8yg0DZc8ApOEI7mw75U70
+## ஈமேக்சு உரைத்திருத்தி - காணொளிகள்
 
+ஈமேக்சு என்பது அதிக திறன் வாய்ந்த ஒரு உரைத்திருத்தி. தமிழில் முதல் முறையாக ஈமேக்சு பயன்படு்த்துவது பற்றி, காஞ்சி லினக்சு பயனர் குழுவின் தங்க அய்யனார், பல்வேறு காணொளி பாடங்களை வெளியிட்டுள்ளார்.
 
+காண்க - https://www.youtube.com/watch?v=VQCYGoC5uqg&list=PL0vwHm0AGyYP8yg0DZc8ApOEI7mw75U70
 
-## Accounts
+## கணக்கு
 
-From Oct 2018 to Till date
+அக்டோபர் Oct 2018 முதல் இதுவரை
 
-Total Donations - Rs 9,83,071
+மொத்த நன்கொடை  - Rs 9,83,071
 
-Total Expenses - Rs 8,84,898
+மொத்த செலவுகள்  - Rs 8,84,898
 
-Total Balance - Rs 98,173
-
-
-
-Donations and expense details are documented [in this
-sheet](https://docs.google.com/spreadsheets/d/1zBXZzjYP_WKfm4y3EpTYw5yOTOeA-sSp8mcNjjNAUe0/edit#gid=0)
+இருப்பு -  Rs 98,173
 
 
+இந்த இணைப்பில் அனைத்து வரவு, செலவு விவரங்கள் பகிரப்படுகின்றன.
+https://docs.google.com/spreadsheets/d/1zBXZzjYP_WKfm4y3EpTYw5yOTOeA-sSp8mcNjjNAUe0/edit#gid=0
 
 
-## Bank account details
-
+## வங்கிக் கணக்கு விவரங்கள்
 
 Kaniyam Foundation \
 Account Number : 606 1010 100 502 79 \
 Union Bank Of India \
 West Tambaram, Chennai \
-IFSC - UBIN0560618
-
- Please send your donations to this account to support activities of Kaniyam Foundation
- Send your name, donation details to kaniyamfoundation@gmail.com 
-
-For more information or queries, write to -
-kaniyamfoundation@gmail.com
+IFSC - UBIN0560618 
 
 
+* உங்கள் நன்கொடைகளை இந்தக் கணக்குக்கு அனுப்பி, கணியம் அறக்கட்டளை செயல்களை ஆதரிக்க வேண்டுகிறோம். 
+* நன்கொடைகளை அனுப்பியபின், உங்கள் பெயர்,நன்கொடை விவரங்களை kaniyamfoundation@gmail.com க்கு அனுப்ப வேண்டுகிறோம்.
 
-
-## Note
-
-Due to various reasons, we missed to send monthly reports for few
-months. Our sincere apologies. Will send every month henceforth. Feel
-free to report to us if we miss to send report every month. Thanks.
+மேலும் விவரங்களுக்கு எழுதுக -  kaniyamfoundation@gmail.com
 
 
 
 
+## குறிப்பு 
 
-
+பல்வேறு காரணங்களால், ஒரு ஆண்டுக்கும் மேலாக, மாத அறிக்கை அனுப்பத் தவறி விட்டோம். அருள்கூர்ந்து மன்னிக்கவும். இனி ஒவ்வொரு மாதமும் அனுப்புவோம். தவறினால், தயங்காமல் சுட்டிக்காட்ட வேண்டுகிறோம். நன்றி.
