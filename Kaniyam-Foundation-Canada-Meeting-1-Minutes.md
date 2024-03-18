@@ -7,7 +7,9 @@ Meeting : 1
 Venue : Scarborough, Canada
 
 Chairman -  VENKAT VENKATARAMANAN 
+
 Secretary - NATKEERAN LEDCHUMYKANTHAN
+
 Treasurer -JAY VARATHARAJAN
 
 Will add Shrinivasan as Director on the first tax filing at April 2024.
